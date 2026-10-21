@@ -1,0 +1,18 @@
+# Neo4j for the knowledge graph (optional). The verified run used the in-process NetworkX graph.
+#   docker compose up -d
+#   python scripts/load_neo4j.py --uri bolt://localhost:7687 --user neo4j --password <NEO4J_PASSWORD>
+#   docker compose down
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: amt-graph-neo4j
+    ports:
+      - "7474:7474"   # browser
+      - "7687:7687"   # bolt
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-change-me-please}
+      NEO4J_server_memory_heap_max__size: 1G
+    volumes:
+      - neo4j-data:/data
+volumes:
+  neo4j-data:

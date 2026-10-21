@@ -1,0 +1,11 @@
+[project]
+name = "graph-rag-aviation-maintenance"
+version = "1.0.0"
+description = "Graph RAG vs vector RAG on the FAA Aviation Maintenance Technician Handbook (Airframe): LLM-extracted knowledge graph, entity-linked k-hop retrieval, and an evaluation on single-hop and multi-hop reference questions."
+requires-python = ">=3.10"
+license = "AGPL-3.0-only"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

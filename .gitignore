@@ -1,0 +1,22 @@
+# data & caches
+data/raw/
+data/cache/
+data/neo4j/
+mlruns/
+mlartifacts/
+.cache/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# env & editors
+.env
+.vscode/
+.idea/
+.DS_Store
