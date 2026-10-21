@@ -1,0 +1,195 @@
+{
+  "run_utc": "2026-10-10T15:04:36+00:00",
+  "quick": false,
+  "data": {
+    "handbook": "FAA-H-8083-31B Aviation Maintenance Technician Handbook - Airframe (2023)",
+    "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf",
+    "file": "FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf",
+    "sha256": "e5adb2696b545344b42bf7bf93c113ea94ff1456e8f8f772a6b6b02e243c4f13",
+    "chapters": [
+      12,
+      13
+    ],
+    "parse": {
+      "chapters": {
+        "12": [
+          680,
+          731
+        ],
+        "13": [
+          732,
+          823
+        ]
+      },
+      "n_pages": 144,
+      "units_by_kind": {
+        "heading": 198,
+        "body": 1048,
+        "caption": 237
+      },
+      "toc_headings": 198,
+      "toc_headings_found": 198,
+      "table_candidates": 107,
+      "tables_kept": 0,
+      "ocr_pages": [],
+      "ocr_needed_unavailable": [],
+      "headings_not_in_outline": [
+        "R A"
+      ],
+      "chapter_titles": {
+        "12": "Hydraulic & Pneumatic Power Systems",
+        "13": "Aircraft Landing Gear Systems"
+      },
+      "n_sections": 188,
+      "n_chunks": 375,
+      "body_words": 60850
+    }
+  },
+  "eval": {
+    "questions": 60,
+    "single": 30,
+    "multi": 30,
+    "multi_cross_chapter": 10,
+    "answered_subset": [
+      "S01",
+      "S02",
+      "S05",
+      "S06",
+      "S08",
+      "S11",
+      "S13",
+      "S17",
+      "S19",
+      "S25",
+      "S28",
+      "S30",
+      "M01",
+      "M03",
+      "M05",
+      "M08",
+      "M13",
+      "M19",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M29",
+      "M30"
+    ]
+  },
+  "extraction": {
+    "windows": 63,
+    "chunks_covered": 126,
+    "max_triples_per_window": 6,
+    "max_tokens": 300,
+    "parse_failures": 0,
+    "triples_returned": 378,
+    "triples_kept": 272,
+    "status_counts": {
+      "kept": 272,
+      "rejected:type_mismatch": 47,
+      "rejected:not_grounded": 32,
+      "rejected:schema": 16,
+      "rejected:generic_entity": 10,
+      "rejected:self_loop": 1
+    },
+    "model_seconds": 241.6,
+    "model_seconds_new_this_run": 220.4,
+    "mean_output_tokens": 192.9206349206349
+  },
+  "extraction_windows": {
+    "size": 2,
+    "every": 3
+  },
+  "graph_default": {
+    "edges": "llm",
+    "hops": 1,
+    "decay": 0.5,
+    "max_neighbors": 10
+  },
+  "graph_stats": {
+    "llm": {
+      "edge_mode": "llm",
+      "entities": 297,
+      "entities_mentioned_in_corpus": 277,
+      "relation_edges_llm": 272,
+      "nx_edges": 264,
+      "mean_degree": 1.7777777777777777,
+      "largest_component": 155,
+      "components": 44,
+      "chunks_with_entity": 375,
+      "chunks_total": 375,
+      "acronym_aliases": 1
+    },
+    "llm_lenient": {
+      "edge_mode": "llm",
+      "entities": 346,
+      "entities_mentioned_in_corpus": 319,
+      "relation_edges_llm": 319,
+      "nx_edges": 309,
+      "mean_degree": 1.7861271676300579,
+      "largest_component": 209,
+      "components": 51,
+      "chunks_with_entity": 375,
+      "chunks_total": 375,
+      "acronym_aliases": 1
+    },
+    "cooc": {
+      "edge_mode": "cooc",
+      "entities": 297,
+      "entities_mentioned_in_corpus": 277,
+      "relation_edges_llm": 272,
+      "nx_edges": 4839,
+      "mean_degree": 32.58585858585859,
+      "largest_component": 277,
+      "components": 21,
+      "chunks_with_entity": 375,
+      "chunks_total": 375,
+      "acronym_aliases": 1
+    }
+  },
+  "entity_linking": {
+    "string": 54,
+    "dense_fallback": 6,
+    "none": 0,
+    "mean_seeds": 1.8666666666666667,
+    "questions_with_fewer_than_5_graph_candidates": 1
+  },
+  "acronyms_found": 13,
+  "neo4j_cypher_statements": 29,
+  "retrieval": {
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "depth": 50,
+    "k_context": 5,
+    "rrf_k": 60
+  },
+  "llm": {
+    "model": "qwen3:4b",
+    "options": {
+      "temperature": 0.0,
+      "seed": 0,
+      "num_ctx": 4096
+    },
+    "think": false
+  },
+  "llm_usage": {
+    "replies_in_cache": 220,
+    "model_seconds_all_cached_replies": 460.8,
+    "new_calls_this_run": 195,
+    "new_model_seconds_this_run": 381.1,
+    "cache_hits_this_run": 12
+  },
+  "timings_s": {
+    "extraction_wall_s": 220.7,
+    "embed_gpu_s": 0.7,
+    "retrieval_wall_s": 11.4,
+    "answer_judge_wall_s": 161.3,
+    "total_wall_s": 393.9
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "threads": 2
+  }
+}

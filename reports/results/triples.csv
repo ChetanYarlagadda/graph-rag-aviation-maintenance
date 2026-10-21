@@ -1,0 +1,379 @@
+window,head,head_type,relation,tail,tail_type,provenance,status
+12-001+12-002,landing gear,component,PART_OF,hydraulic system,system,12-001,kept
+12-001+12-002,flaps,component,PART_OF,hydraulic system,system,12-001,kept
+12-001+12-002,flight control surfaces,component,PART_OF,hydraulic system,system,12-001,kept
+12-001+12-002,brakes,component,PART_OF,hydraulic system,system,12-001,kept
+12-001+12-002,hydraulic system,system,PART_OF,aircraft,system,,rejected:generic_entity
+12-001+12-002,hydraulic fluid,material,USES_MATERIAL,hydraulic system,system,,rejected:type_mismatch
+12-007+12-008,fire point,hazard,CAUSES,ignition,hazard,,rejected:not_grounded
+12-007+12-008,minerals,material,USES_MATERIAL,hydraulic system,system,,rejected:type_mismatch
+12-007+12-008,polyalphaolef,material,USES_MATERIAL,hydraulic system,system,,rejected:type_mismatch
+12-007+12-008,phosphate esters,material,USES_MATERIAL,hydraulic system,system,,rejected:type_mismatch
+12-007+12-008,MIL-H-83282,material,USES_MATERIAL,hydraulic system,system,,rejected:type_mismatch
+12-007+12-008,MIL-H-5606,material,USES_MATERIAL,hydraulic system,system,,rejected:type_mismatch
+12-013+12-014,phosphate ester-based fluids,material,USES_MATERIAL,aircraft,system,,rejected:generic_entity
+12-013+12-014,phosphate est,material,USES_MATERIAL,aircraft,system,,rejected:generic_entity
+12-013+12-014,aluminum,component,CAUSES,corrosion,hazard,,rejected:not_grounded
+12-013+12-014,silver,component,CAUSES,corrosion,hazard,,rejected:not_grounded
+12-013+12-014,zinc,component,CAUSES,corrosion,hazard,,rejected:not_grounded
+12-013+12-014,magnesium,component,CAUSES,corrosion,hazard,,rejected:not_grounded
+12-019+12-020,filters,component,PART_OF,hydraulic system,system,12-019;12-020,kept
+12-019+12-020,hydraulic fluid,material,USES_MATERIAL,cleaning solvent,material,12-019,kept
+12-019+12-020,hydraulic lines,component,CONNECTED_TO,hydraulic fittings,component,12-019;12-020,kept
+12-019+12-020,hydraulic system,system,CAUSES,particulate contamination,hazard,12-020,kept
+12-019+12-020,hydraulic system,system,CONTAINS,hydraulic fluid,material,,rejected:schema
+12-019+12-020,hydraulic lines,component,REQUIRES_TOOL,cleaning solvent,material,,rejected:type_mismatch
+12-025+12-026,selector valve,component,PART_OF,open center hydraulic system,system,12-025,kept
+12-025+12-026,pump,component,POWERED_BY,actuating mechanism,component,12-025;12-026,kept
+12-025+12-026,compensator,component,CONTROLS,pump,component,12-026,kept
+12-025+12-026,selector valve,component,PART_OF,closed center hydraulic system,system,,rejected:not_grounded
+12-025+12-026,relief valve,component,USES_MATERIAL,fluid,material,,rejected:generic_entity
+12-025+12-026,pressure regulator,component,PROCEDURE_FOR,closed center hydraulic system,system,,rejected:type_mismatch
+12-031+12-032,reservoir,component,PART_OF,hydraulic system,system,12-031;12-032,kept
+12-031+12-032,finger strainer,component,PART_OF,reservoir,component,12-031;12-032,kept
+12-031+12-032,reservoir,component,USES_MATERIAL,hydraulic fluid,material,12-031;12-032,kept
+12-031+12-032,reservoir,component,CONNECTED_TO,pump,component,12-031;12-032,kept
+12-031+12-032,finger str,component,PART_OF,reservoir,component,,rejected:not_grounded
+12-031+12-032,reservoir,component,CAUSES,fluid foaming,hazard,,rejected:not_grounded
+12-037+12-038,small piston,component,PART_OF,reservoir,component,12-037,kept
+12-037+12-038,reservoir,component,CONNECTED_TO,pump suction port,component,12-037,kept
+12-037+12-038,reservoir,component,CONNECTED_TO,return port,component,12-037,kept
+12-037+12-038,reservoir,component,CONNECTED_TO,pressurizing port,component,12-037,kept
+12-037+12-038,reservoir,component,CONNECTED_TO,overboard drain port,component,12-037,kept
+12-037+12-038,reservoir,component,CONNECTED_TO,bleed port,component,12-037,kept
+12-043+12-044,micron-type filter assembly,component,PART_OF,hydraulic power systems,system,12-043;12-044,kept
+12-043+12-044,micron element,component,PART_OF,micron-type filter assembly,component,12-043;12-044,kept
+12-043+12-044,micron element,component,CAUSES,clogged filter element,hazard,12-043,kept
+12-043+12-044,spring-loaded relief valve,component,CONNECTED_TO,filter head,component,12-043,kept
+12-043+12-044,micron element,component,",",specially treated paper,material,,rejected:schema
+12-043+12-044,hydraulic fluid,material,USES_MATERIAL,micron-type filter assembly,component,,rejected:type_mismatch
+12-049+12-050,power-driven pump,component,PART_OF,hydraulic power system,system,12-049,kept
+12-049+12-050,hand pump,component,PART_OF,hydraulic power system,system,12-049;12-050,kept
+12-049+12-050,power-driven pump,component,POWERED_BY,engine,component,12-049,kept
+12-049+12-050,power-driven pump,component,POWERED_BY,electric motor,component,12-049,kept
+12-049+12-050,power-driven pump,component,POWERED_BY,air,component,12-049,kept
+12-049+12-050,ram air turbine,component,CAUSES,hydraulic power generation,hazard,,rejected:not_grounded
+12-055+12-056,gear-type power pump,component,PART_OF,hydraulic power systems,system,12-055,kept
+12-055+12-056,gear-type power pump,component,POWERED_BY,aircraft engine,component,12-055,kept
+12-055+12-056,gear-type power pump,component,CONNECTED_TO,reservoir,component,12-055,kept
+12-055+12-056,gear-type power pump,component,CONNECTED_TO,pressure line,component,12-055,kept
+12-055+12-056,gerotor pump,component,PART_OF,hydraulic power systems,system,12-055;12-056,kept
+12-055+12-056,gerotor pump,component,USES_MATERIAL,fluid,material,,rejected:generic_entity
+12-061+12-062,vane pump,component,PART_OF,hydraulic power system,system,12-061,kept
+12-061+12-062,vane pump,component,PART_OF,power-driven pumps,system,12-061,kept
+12-061+12-062,vane pump,component,CONNECTED_TO,pump inlet port,component,12-061,kept
+12-061+12-062,vane pump,component,CONNECTED_TO,pump outlet port,component,12-061,kept
+12-061+12-062,variable-displacement pump,component,PART_OF,hydraulic power system,system,12-062,kept
+12-061+12-062,vane pump,component,USES_MATERIAL,fluid,material,,rejected:generic_entity
+12-067+12-068,selector valve,component,PART_OF,hydraulic power systems,system,12-067;12-068,kept
+12-067+12-068,selector valve,component,CONTROLS,hydraulic actuating cylinder,component,12-067,kept
+12-067+12-068,selector valve,component,CONNECTED_TO,actuating unit,component,12-067;12-068,kept
+12-067+12-068,selector valve,component,USES_MATERIAL,hydraulic fluid,material,12-067;12-068,kept
+12-067+12-068,four-way valve,component,PART_OF,hydraulic power systems,system,12-068,kept
+12-067+12-068,four-way valve,component,CONNECTED_TO,hydraulic system,system,12-068,kept
+12-073+12-074,sequence valve,component,PART_OF,flow control valves,component,12-073;12-074,kept
+12-073+12-074,landing gear,component,PART_OF,hydraulic power systems,system,12-073,kept
+12-073+12-074,sequence valve,component,CONTROLS,primary actuator,component,12-073;12-074,kept
+12-073+12-074,sequence valve,component,USES_MATERIAL,hydraulic fluid,material,12-073;12-074,kept
+12-073+12-074,pressure-controlled sequence valve,component,PROCEDURE_FOR,actuating line,component,,rejected:type_mismatch
+12-073+12-074,sequence valve,component,CAUSES,delayed retraction,hazard,,rejected:not_grounded
+12-079+12-080,pressure relief valve,component,PART_OF,hydraulic power systems,system,12-079;12-080,kept
+12-079+12-080,pressure relief valve,component,CAUSES,component failure,hazard,12-079,kept
+12-079+12-080,pressure relief valve,component,CONTROLS,hydraulic pressure,material,12-079;12-080,kept
+12-079+12-080,pressure relief valve,component,USES_MATERIAL,hydraulic fluid,material,12-079;12-080,kept
+12-079+12-080,pressure relief valve,component,CONNECTED_TO,reservoir return line,component,12-079,kept
+12-079+12-080,pressure relief valve adjustment,procedure,PROCEDURE_FOR,pressure relief valve,component,,rejected:not_grounded
+12-085+12-086,shuttle valve,component,PART_OF,hydraulic power system,system,12-085,kept
+12-085+12-086,shuttle valve,component,CONNECTED_TO,alternate system,system,12-085,kept
+12-085+12-086,shuttle valve,component,CONNECTED_TO,normal system,system,12-085,kept
+12-085+12-086,shutoff valve,component,CONTROLS,pressure switches,component,12-085;12-086,kept
+12-085+12-086,shuttle valve,component,USES_MATERIAL,fluid,material,,rejected:generic_entity
+12-085+12-086,shutoff valve,component,POWERED_BY,electricity,material,,rejected:not_grounded
+12-091+12-092,actuating cylinder,component,PART_OF,hydraulic power systems,system,12-091;12-092,kept
+12-091+12-092,actuating cylinder,component,PART_OF,hydraulic & pneumatic power systems,system,12-091;12-092,kept
+12-091+12-092,actuating cylinder,component,PART_OF,linear actuators,component,12-091;12-092,kept
+12-091+12-092,cylinder housing,component,PART_OF,actuating cylinder,component,12-091,kept
+12-091+12-092,piston rod,component,PART_OF,actuating cylinder,component,12-091,kept
+12-091+12-092,seals,component,PART_OF,actuating cylinder,component,12-091,kept
+12-097+12-098,power transfer unit,component,PART_OF,hydraulic power systems,system,12-097,kept
+12-097+12-098,hydraulic motor-driven generator,component,PART_OF,hydraulic power systems,system,12-098,kept
+12-097+12-098,power transfer unit,component,CONNECTED_TO,hydraulic pump,component,12-097,kept
+12-097+12-098,power transfer unit,component,CONNECTED_TO,hydraulic motor,component,12-097,kept
+12-097+12-098,power transfer unit,component,USES_MATERIAL,hydraulic fluid,material,12-097,kept
+12-097+12-098,hydraulic motor-driven generator,component,CONTROLS,output frequency,hazard,12-098,kept
+12-103+12-104,O-ring,component,PART_OF,hydraulic power systems,system,12-103;12-104,kept
+12-103+12-104,O-ring,component,USES_MATERIAL,MIL-H-5606 fluid,material,12-103,kept
+12-103+12-104,O-ring,component,USES_MATERIAL,hydrocarbon fluid,material,12-103,kept
+12-103+12-104,O-ring,component,COLOR_CODED_WITH,blue,color,,rejected:schema
+12-103+12-104,O-ring,component,COLOR_CODED_WITH,red,color,,rejected:schema
+12-103+12-104,O-ring,component,COLOR_CODED_WITH,green,color,,rejected:schema
+12-109+12-110,wipers,component,PART_OF,hydraulic power systems,system,12-109,kept
+12-109+12-110,wipers,component,CAUSES,dirt entering the system,hazard,12-109,kept
+12-109+12-110,wipers,component,PREVENTS,piston shaft scoring,hazard,12-109,kept
+12-109+12-110,boeing 737 next generation,system,POWERED_BY,hydraulic systems,system,12-110,kept
+12-109+12-110,system a,system,POWERED_BY,hydraulic systems,system,12-109;12-110,kept
+12-109+12-110,system b,system,POWERED_BY,hydraulic systems,system,12-110,kept
+12-115+12-116,standby hydraulic system,system,PART_OF,boeing 737 next generation hydraulic system,system,12-115,kept
+12-115+12-116,standby hydraulic system,system,CONTROLS,thrust reversers,component,12-115,kept
+12-115+12-116,standby hydraulic system,system,CONTROLS,rudder,component,12-115,kept
+12-115+12-116,standby hydraulic system,system,CONTROLS,leading edge flaps and slats,component,12-115,kept
+12-115+12-116,standby hydraulic system,system,CONTROLS,standby yaw damper,component,12-115,kept
+12-115+12-116,standby hydraulic system,system,USES_MATERIAL,electric acmp,component,,rejected:type_mismatch
+12-121+12-122,center hydraulic system,system,PART_OF,boeing 777 hydraulic system,system,12-121;12-122,kept
+12-121+12-122,center hydraulic system,system,SUPPLIES_PRESSURIZED_FLUID_TO,nose landing gear actuation,component,,rejected:schema
+12-121+12-122,center hydraulic system,system,SUPPLIES_PRESSURIZED_FLUID_TO,nose landing gear steering,component,,rejected:schema
+12-121+12-122,center hydraulic system,system,SUPPLIES_PRESSURIZED_FLUID_TO,alternate brakes,component,,rejected:schema
+12-121+12-122,center hydraulic system,system,SUPPLIES_PRESSURIZED_FLUID_TO,main landing gear actuation,component,,rejected:schema
+12-121+12-122,center hydraulic system,system,SUPPLIES_PRESSURIZED_FLUID_TO,main landing gear steering,component,,rejected:schema
+12-127+12-128,air bottle,component,PART_OF,high-pressure pneumatic system,system,12-127;12-128,kept
+12-127+12-128,charging valve,component,PART_OF,high-pressure pneumatic system,system,12-127,kept
+12-127+12-128,control valve,component,PART_OF,high-pressure pneumatic system,system,12-127;12-128,kept
+12-127+12-128,air bottle,component,USES_MATERIAL,air,material,12-127;12-128,kept
+12-127+12-128,control valve,component,CONTROLS,emergency air brakes,component,12-127;12-128,kept
+12-127+12-128,air bottle,component,POWERED_BY,ground-operated compressor,tool,,rejected:type_mismatch
+12-133+12-134,emergency backup system,system,PART_OF,high-pressure pneumatic systems,system,12-133;12-134,kept
+12-133+12-134,landing gear extension,procedure,PROCEDURE_FOR,emergency landing gear extension system,system,12-133;12-134,kept
+12-133+12-134,nitrogen bottles,component,CONNECTED_TO,outlet valve,component,12-133,kept
+12-133+12-134,outlet valve,component,POWERED_BY,nitrogen bottles,component,12-133,kept
+12-133+12-134,emergency landing gear extension system,system,USES_MATERIAL,nitrogen,material,12-133;12-134,kept
+12-133+12-134,landing gear handle,component,CONTROLS,outlet valve,component,12-133;12-134,kept
+12-139+13-001,air compressor,component,PART_OF,pneumatic power system,system,12-139,kept
+12-139+13-001,lubricating oil level check,procedure,PROCEDURE_FOR,air compressor,component,12-139,kept
+12-139+13-001,pneumatic system purging,procedure,PROCEDURE_FOR,pneumatic power system,system,12-139,kept
+12-139+13-001,air bottles,component,USES_MATERIAL,nitrogen,material,12-139,kept
+12-139+13-001,sight gauge,tool,REQUIRES_TOOL,lubricating oil level check,procedure,,rejected:type_mismatch
+12-139+13-001,pneumatic system purging,procedure,REQUIRES_TOOL,pressurizing,procedure,,rejected:type_mismatch
+13-006+13-007,tricycle-type landing gear,component,PART_OF,aircraft landing gear,system,13-006,kept
+13-006+13-007,bogie,component,PART_OF,main landing gear,component,13-006,kept
+13-006+13-007,triple bogie main gear,component,PART_OF,boeing 777,system,13-006,kept
+13-006+13-007,air/oil shock struts,component,PART_OF,tricycle-type landing gear,component,13-006,kept
+13-006+13-007,retraction and safety devices,component,PART_OF,tricycle-type landing gear,component,13-006,kept
+13-006+13-007,steering systems,component,PART_OF,tricycle-type landing gear,component,13-006,kept
+13-012+13-013,bungee cord,component,PART_OF,non-shock absorbing landing gear,system,13-012,kept
+13-012+13-013,bungee cord,component,CONNECTED_TO,flexing gear assembly,component,13-012,kept
+13-012+13-013,bungee cord,component,USES_MATERIAL,elastic rubber,material,13-012,kept
+13-012+13-013,donut-type rubber cushion,component,USES_MATERIAL,solid rubber,material,13-012,kept
+13-012+13-013,bungee cord,component,CAUSES,damage,hazard,,rejected:not_grounded
+13-012+13-013,shock strut,component,PROCEDURE_FOR,landing gear,system,,rejected:type_mismatch
+13-018+13-019,shock strut,component,PART_OF,landing gear,system,13-018;13-019,kept
+13-018+13-019,shock strut,component,CONTROLS,fluid flow,hazard,13-018;13-019,kept
+13-018+13-019,shock strut,component,USES_MATERIAL,hydraulic fluid,material,13-018,kept
+13-018+13-019,shock strut,component,PROCEDURE_FOR,filling shock strut,procedure,,rejected:type_mismatch
+13-018+13-019,shock strut,component,INSPECTION_OF,shock strut,component,,rejected:self_loop
+13-018+13-019,shock strut,component,REQUIRES_TOOL,jack,tool,,rejected:type_mismatch
+13-024+13-025,shock strut,component,PART_OF,landing gear,system,13-024;13-025,kept
+13-024+13-025,service valve,component,PART_OF,shock strut,component,13-024;13-025,kept
+13-024+13-025,service valve swivel nut,component,CONTROLS,inflation,hazard,13-024,kept
+13-024+13-025,valve core removal tool,tool,REQUIRES_TOOL,remove valve core,procedure,,rejected:type_mismatch
+13-024+13-025,hydraulic fluid,material,USES_MATERIAL,shock strut,component,,rejected:type_mismatch
+13-024+13-025,exerciser jack,tool,REQUIRES_TOOL,jack lower strut,procedure,,rejected:type_mismatch
+13-030+13-031,toe-in check,procedure,PROCEDURE_FOR,landing gear alignment,system,13-030,kept
+13-030+13-031,toe-out check,procedure,PROCEDURE_FOR,landing gear alignment,system,13-030,kept
+13-030+13-031,aluminum plates,component,PART_OF,landing gear alignment,system,13-030,kept
+13-030+13-031,straight edge,tool,USES_MATERIAL,grease,material,13-030,kept
+13-030+13-031,camber check,procedure,PROCEDURE_FOR,wheel alignment,system,13-030,kept
+13-030+13-031,carpenter's square,tool,CONNECTED_TO,straight edge,component,,rejected:type_mismatch
+13-036+13-037,shuttle valve,component,PART_OF,small aircraft retraction system,system,13-036;13-037,kept
+13-036+13-037,restrictor,component,CONNECTED_TO,nose wheel actuator,component,13-036,kept
+13-036+13-037,gear-up check valve,component,USES_MATERIAL,hydraulic fluid,material,13-036;13-037,kept
+13-036+13-037,hydraulic gear pump,component,POWERED_BY,electric motor,component,13-036;13-037,kept
+13-036+13-037,low-pressure control valve,component,CAUSES,gear retraction,procedure,,rejected:type_mismatch
+13-036+13-037,electric limit switch,component,PROCEDURE_FOR,three gears down and locked,component,,rejected:type_mismatch
+13-042+13-043,emergency extension system,procedure,PROCEDURE_FOR,landing gear,component,13-042;13-043,kept
+13-042+13-043,free-fall valve,component,USES_MATERIAL,hydraulic fluid,material,13-042,kept
+13-042+13-043,emergency release handle,component,CONNECTED_TO,gear uplocks,component,13-042;13-043,kept
+13-042+13-043,emergency extension system,procedure,CAUSES,free fall,hazard,13-043,kept
+13-042+13-043,emergency extension system,procedure,REQUIRES_TOOL,emergency release handle,tool,13-042;13-043,kept
+13-042+13-043,free-fall valve,component,PART_OF,emergency extension system,procedure,,rejected:type_mismatch
+13-048+13-049,landing gear position indicators,component,PART_OF,landing gear safety devices,system,13-048;13-049,kept
+13-048+13-049,landing gear position indicators,component,USES_MATERIAL,light,material,13-048;13-049,kept
+13-048+13-049,landing gear position indicators,component,CAUSES,gear not down and locked,hazard,13-049,kept
+13-048+13-049,landing gear position indicators,component,INSPECTION_OF,landing gear,component,,rejected:type_mismatch
+13-048+13-049,landing gear position indicators,component,PROCEDURE_FOR,gear position status,procedure,,rejected:type_mismatch
+13-048+13-049,landing gear position indicators,component,REQUIRES_TOOL,instrument panel,tool,,rejected:type_mismatch
+13-054+13-055,landing gear switches,component,PART_OF,landing gear system,system,13-054,kept
+13-054+13-055,landing gear doors,component,PART_OF,landing,system,13-054;13-055,kept
+13-054+13-055,landing gear actuating cylinders,component,PART_OF,landing gear system,system,13-054,kept
+13-054+13-055,hydraulic latch cylinder,component,PART_OF,landing gear door latch,component,13-055,kept
+13-054+13-055,latch hook,component,PART_OF,landing gear door latch,component,13-055,kept
+13-054+13-055,over-travel,hazard,CAUSES,landing gear latch mechanisms,component,,rejected:type_mismatch
+13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,landing gear system,system,13-060;13-061,kept
+13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,landing gear component,component,13-060,kept
+13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,landing gear linkage,component,13-060;13-061,kept
+13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,emergency back-up extension system,system,13-060,kept
+13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,landing gear doors,component,13-061,kept
+13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,landing gear switches,component,13-061,kept
+13-066+13-067,metering valve,component,PART_OF,nose wheel steering system,system,13-066;13-067,kept
+13-066+13-067,steering cylinder A,component,PART_OF,nose wheel steering system,system,13-066;13-067,kept
+13-066+13-067,steering spindle,component,CONNECTED_TO,nose gear shock strut,component,13-066,kept
+13-066+13-067,steering spindle,component,CONTROLS,nose wheel turn,hazard,13-066;13-067,kept
+13-066+13-067,orifice rod,component,CONNECTED_TO,scissor follow-up links,component,13-067,kept
+13-066+13-067,compensator unit,component,USES_MATERIAL,hydraulic system return manifold,system,,rejected:type_mismatch
+13-072+13-073,vane-type shimmy damper,component,PART_OF,nose wheel steering systems,system,13-072,kept
+13-072+13-073,vane-type shimmy damper,component,CONTROLS,nose gear oscillation,hazard,13-072,kept
+13-072+13-073,vane-type shimmy damper,component,USES_MATERIAL,fluid,material,,rejected:generic_entity
+13-072+13-073,vane-type shimmy damper,component,REQUIRES_TOOL,fluid level indicator,tool,,rejected:type_mismatch
+13-072+13-073,vane-type shimmy damper,component,PROCEDURE_FOR,inspection,inspection,,rejected:type_mismatch
+13-072+13-073,vane-type shimmy damper,component,PROCEDURE_FOR,servicing,procedure,,rejected:type_mismatch
+13-078+13-079,outboard wheel half,component,PART_OF,aircraft wheels,component,13-078;13-079,kept
+13-078+13-079,outboard wheel half,component,CONNECTED_TO,inboard wheel half,component,13-078,kept
+13-078+13-079,outboard wheel half,component,USES_MATERIAL,air,material,13-079,kept
+13-078+13-079,outboard wheel half,component,CAUSES,wheel assembly explosion,hazard,13-079,kept
+13-078+13-079,outboard wheel half,component,PROCEDURE_FOR,inflating and deflating tubeless tires,procedure,,rejected:type_mismatch
+13-078+13-079,outboard wheel half,component,REQUIRES_TOOL,hub cap fairing,tool,,rejected:type_mismatch
+13-084+13-085,tire,component,PART_OF,wheel assembly,component,13-084,kept
+13-084+13-085,wheel assembly,component,PART_OF,aircraft wheels,component,13-084;13-085,kept
+13-084+13-085,aircraft wheels,component,PART_OF,landing gear systems,system,13-084;13-085,kept
+13-084+13-085,off aircraft wheel inspection,procedure,PROCEDURE_FOR,wheel assembly,component,13-084;13-085,kept
+13-084+13-085,off aircraft wheel inspection,procedure,REQUIRES_TOOL,soft brush,tool,13-085,kept
+13-084+13-085,wheel bearing,component,PART_OF,wheel assembly,component,13-085,kept
+13-090+13-091,wheel,component,PART_OF,aircraft wheels,system,13-090;13-091,kept
+13-090+13-091,dye penetrant inspection,inspection,INSPECTION_OF,bead area,component,13-090,kept
+13-090+13-091,eddy current inspection,inspection,INSPECTION_OF,bead seat area,component,13-090,kept
+13-090+13-091,wheel brake disc drive key area,component,CAUSES,cracks,hazard,13-090;13-091,kept
+13-090+13-091,fusible plug,component,CAUSES,air release,hazard,13-091,kept
+13-090+13-091,tie bolt,component,REQUIRES_TOOL,magnetic particle inspection,procedure,,rejected:type_mismatch
+13-096+13-097,disc brake,component,PART_OF,aircraft brakes,system,13-097,kept
+13-096+13-097,caliper,component,PART_OF,disc brake,component,13-097,kept
+13-096+13-097,disc,component,CONNECTED_TO,caliper,component,13-097,kept
+13-096+13-097,aircraft brakes,system,CONTROLS,taxiing,procedure,,rejected:not_grounded
+13-096+13-097,aircraft brakes,system,USES_MATERIAL,brake fluid,material,,rejected:not_grounded
+13-096+13-097,disc brake system,component,CAUSES,overheating,hazard,,rejected:not_grounded
+13-102+13-103,caliper assembly,component,PART_OF,single disc brake,component,13-102;13-103,kept
+13-102+13-103,anchor bolts,component,CONNECTED_TO,torque plate bushings,component,13-102,kept
+13-102+13-103,regular inspection,procedure,PROCEDURE_FOR,single disc brake,component,13-102,kept
+13-102+13-103,single disc brake,component,USES_MATERIAL,linings,component,,rejected:type_mismatch
+13-102+13-103,single disc brake,component,CAUSES,uneven braking,hazard,,rejected:not_grounded
+13-102+13-103,taxiing the aircraft,procedure,REQUIRES_TOOL,brake check tool,tool,,rejected:not_grounded
+13-108+13-109,segmented rotor-disc brakes,system,PART_OF,aircraft landing gear systems,system,13-108;13-109,kept
+13-108+13-109,rotor,component,CONNECTED_TO,stator,component,13-108;13-109,kept
+13-108+13-109,stator,component,CONNECTED_TO,rotor,component,13-108;13-109,kept
+13-108+13-109,backing plate,component,CONNECTED_TO,rotor stack,component,13-108,kept
+13-108+13-109,brake lining material,material,USES_MATERIAL,segmented rotor-disc brakes,system,,rejected:type_mismatch
+13-108+13-109,retraction spring assembly,component,REQUIRES_TOOL,auto clearance adjuster,tool,,rejected:type_mismatch
+13-114+13-115,independent master cylinder,component,PART_OF,brake actuating systems,system,13-115,kept
+13-114+13-115,independent master cylinder,component,CONNECTED_TO,rudder pedal,component,13-115,kept
+13-114+13-115,independent master cylinder,component,USES_MATERIAL,hydraulic fluid,material,13-115,kept
+13-114+13-115,independent master cylinder,component,POWERED_BY,pilot,procedure,,rejected:type_mismatch
+13-114+13-115,brake actuating systems,system,CAUSES,brake failure,hazard,,rejected:not_grounded
+13-114+13-115,independent master cylinder,component,PROCEDURE_FOR,brake system,system,,rejected:type_mismatch
+13-120+13-121,independent master cylinder,component,PART_OF,brake actuating systems,system,13-120;13-121,kept
+13-120+13-121,vented plug,component,CONNECTED_TO,servicing port,component,13-120,kept
+13-120+13-121,compensating port,component,CONNECTED_TO,reservoir,component,13-120,kept
+13-120+13-121,boosted brake master cylinder,component,CONNECTED_TO,rudder pedals,component,13-121,kept
+13-120+13-121,boosted brake system,system,CAUSES,heavy braking,hazard,13-121,kept
+13-120+13-121,servicing port,component,USES_MATERIAL,fluid,material,,rejected:generic_entity
+13-126+13-127,power brakes,component,PART_OF,aircraft brakes,system,13-126;13-127,kept
+13-126+13-127,slide,component,CONNECTED_TO,compensating chamber,component,13-126,kept
+13-126+13-127,slide,component,POWERED_BY,brake pressure fluid,material,13-126;13-127,kept
+13-126+13-127,metering valve,component,CONTROLS,brake system,system,13-126;13-127,kept
+13-126+13-127,auto brake,procedure,PROCEDURE_FOR,landing gear retraction,system,13-127,kept
+13-126+13-127,brake valve feel augmentation unit,component,USES_MATERIAL,brake pressure fluid,material,13-127,kept
+13-132+13-133,brake debooster cylinder,component,PART_OF,emergency brake system,system,13-132;13-133,kept
+13-132+13-133,brake debooster cylinder,component,CONNECTED_TO,control valve,component,13-132,kept
+13-132+13-133,brake debooster cylinder,component,CONNECTED_TO,anti-skid valve,component,13-132,kept
+13-132+13-133,brake debooster cylinder,component,USES_MATERIAL,hydraulic system pressure,material,13-132;13-133,kept
+13-132+13-133,brake debooster cylinder,component,CONTROLS,brake assembly,component,13-132;13-133,kept
+13-132+13-133,lockout debooster,component,CAUSES,hydraulic fluid loss,hazard,13-133,kept
+13-138+13-139,anti-skid control unit,component,PART_OF,aircraft brakes,system,13-138;13-139,kept
+13-138+13-139,wheel sensor,component,CONNECTED_TO,anti-skid control unit,component,13-138;13-139,kept
+13-138+13-139,anti-skid control unit,component,POWERED_BY,dc system,system,13-138;13-139,kept
+13-138+13-139,anti-skid control unit,component,CONTROLS,brake system,system,13-138;13-139,kept
+13-138+13-139,anti-skid control unit,component,USES_MATERIAL,dc voltage,material,13-139,kept
+13-138+13-139,anti-sk. control unit,component,PART_OF,aircraft landing gear systems,system,,rejected:not_grounded
+13-144+13-145,auto brake valve,component,PART_OF,aircraft brakes,system,13-144,kept
+13-144+13-145,anti-skid system,system,CONTROLS,brake pressure,material,13-144,kept
+13-144+13-145,auto brake valve,component,POWERED_BY,anti-skid system,system,13-144,kept
+13-144+13-145,ground test,procedure,PROCEDURE_FOR,anti-skid system,system,13-145,kept
+13-144+13-145,anti-skid control unit,component,USES_MATERIAL,brake fluid,material,,rejected:not_grounded
+13-144+13-145,anti-skid control switch,tool,REQUIRES_TOOL,ground test,procedure,,rejected:type_mismatch
+13-150+13-151,brake lining wear,hazard,CAUSES,excessive brake wear,hazard,,rejected:not_grounded
+13-150+13-151,brake lining wear,hazard,CAUSES,reduced braking efficiency,hazard,,rejected:not_grounded
+13-150+13-151,brake lining wear,hazard,CAUSES,brake failure,hazard,,rejected:not_grounded
+13-150+13-151,brake lining wear,hazard,CAUSES,safety hazard,hazard,,rejected:not_grounded
+13-150+13-151,brake lining wear,hazard,CAUSES,component damage,hazard,,rejected:not_grounded
+13-150+13-151,brake lining wear,hazard,CAUSES,fire hazard,hazard,,rejected:not_grounded
+13-156+13-157,master cylinder,component,PART_OF,brake system,system,13-156;13-157,kept
+13-156+13-157,bleed port,component,CONNECTED_TO,brake assembly,component,13-156,kept
+13-156+13-157,brake reservoir,component,USES_MATERIAL,brake fluid,material,13-156;13-157,kept
+13-156+13-157,bleeding master cylinder brake systems,procedure,PROCEDURE_FOR,brake system,system,13-156;13-157,kept
+13-156+13-157,bleeding master cylinder brake systems,procedure,REQUIRES_TOOL,brake bleeder pot,tool,13-157,kept
+13-156+13-157,brake fluid,material,CAUSES,air bubbles,hazard,13-157,kept
+13-162+13-163,brake assembly,component,PART_OF,aircraft landing gear systems,system,13-162;13-163,kept
+13-162+13-163,bolt and threaded connections,component,PART_OF,brake assembly,component,13-162,kept
+13-162+13-163,brake wear pads,component,PART_OF,brake assembly,component,13-163,kept
+13-162+13-163,uneven wear,hazard,CAUSES,brake failure,hazard,13-162;13-163,kept
+13-162+13-163,cracks,hazard,CAUSES,brake failure,hazard,13-162;13-163,kept
+13-162+13-163,discs,component,What is the relation for discs?,brake assembly,component,,rejected:schema
+13-168+13-169,brake linings replacement,procedure,PROCEDURE_FOR,brake assembly,component,13-168;13-169,kept
+13-168+13-169,goodyear single disc brake assembly,component,PART_OF,aircraft landing gear systems,system,13-168,kept
+13-168+13-169,cleveland brake assembly,component,PART_OF,aircraft landing gear systems,system,13-169,kept
+13-168+13-169,anti-rattle clips,component,CONNECTED_TO,wheel,component,13-168,kept
+13-168+13-169,brake lining pucks,component,USES_MATERIAL,brake fluid,material,,rejected:not_grounded
+13-168+13-169,rivet clinching tool,tool,REQUIRES_TOOL,brake linings replacement,procedure,,rejected:type_mismatch
+13-174+13-175,brake disc,component,PART_OF,brake system,system,13-174,kept
+13-174+13-175,warped disc,component,CAUSES,chattering,hazard,13-174,kept
+13-174+13-175,disc stack,component,CONNECTED_TO,brake disc,component,13-174,kept
+13-174+13-175,overheated disc,component,CAUSES,chattering,hazard,13-174,kept
+13-174+13-175,brake lining,component,What is the relation between brake lining and brake disc?,brake disc,component,,rejected:schema
+13-174+13-175,tire,component,USES_MATERIAL,air,material,,rejected:not_grounded
+13-180+13-181,type vii tire,component,PART_OF,aircraft tire classification,system,13-180,kept
+13-180+13-181,type viii tire,component,PART_OF,aircraft tire classification,system,13-180,kept
+13-180+13-181,tire diameter,component,USES_MATERIAL,inches,material,13-180,kept
+13-180+13-181,tire section width,component,USES_MATERIAL,inches,material,13-180,kept
+13-180+13-181,ply rating,component,CAUSES,tire strength,hazard,13-181,kept
+13-180+13-181,tire ply,component,PART_OF,tire construction,system,13-181,kept
+13-186+13-187,flippers,component,PART_OF,tire,component,13-186,kept
+13-186+13-187,chafers,component,PART_OF,tire,component,13-186,kept
+13-186+13-187,carcass plies,component,PART_OF,tire,component,13-186;13-187,kept
+13-186+13-187,radial tire,component,PART_OF,tire,component,13-186;13-187,kept
+13-186+13-187,bias tire,component,PART_OF,tire,component,13-187,kept
+13-186+13-187,tread reinforcing plies,component,PART_OF,tire,component,13-187,kept
+13-192+13-193,tire condition,hazard,CAUSES,internal damage,hazard,13-192;13-193,kept
+13-192+13-193,tire,component,PART_OF,aircraft landing gear systems,system,13-192;13-193,kept
+13-192+13-193,tire pressure,inspection,INSPECTION_OF,tire,component,13-192;13-193,kept
+13-192+13-193,tire pressure check,procedure,PROCEDURE_FOR,tire,component,,rejected:not_grounded
+13-192+13-193,t,component,PART_OF,aircraft landing gear systems,system,,rejected:schema
+13-192+13-193,tire pressure,inspection,USES_MATERIAL,aircraft,system,,rejected:generic_entity
+13-198+13-199,tire,component,PART_OF,aircraft landing gear systems,system,13-198;13-199,kept
+13-198+13-199,tread condition,inspection,INSPECTION_OF,tire,component,13-198;13-199,kept
+13-198+13-199,foreign object,hazard,CAUSES,tire unairworthy,hazard,13-198,kept
+13-198+13-199,flat spot,hazard,CAUSES,tire unairworthy,hazard,13-198;13-199,kept
+13-198+13-199,tread undercutting,hazard,CAUSES,tire unairworthy,hazard,13-198,kept
+13-198+13-199,cut across tread rib,hazard,CAUSES,tire unairworthy,hazard,13-198,kept
+13-204+13-205,tire and wheel assembly,component,PART_OF,aircraft landing gear systems,system,13-204;13-205,kept
+13-204+13-205,tire,component,PART_OF,tire and wheel assembly,component,13-204;13-205,kept
+13-204+13-205,valve core,component,PART_OF,tire,component,13-204,kept
+13-204+13-205,tire removal,procedure,PROCEDURE_FOR,tire and wheel assembly,component,13-204;13-205,kept
+13-204+13-205,tire and wheel assembly,component,USES_MATERIAL,air,material,,rejected:not_grounded
+13-204+13-205,tire and wheel assembly,component,CAUSES,explosion hazard,hazard,,rejected:not_grounded
+13-210+13-211,tire,component,PART_OF,aircraft landing gear systems,system,13-210;13-211,kept
+13-210+13-211,tire inspection,inspection,INSPECTION_OF,tire,component,13-210,kept
+13-210+13-211,tire repair,procedure,PROCEDURE_FOR,tire,component,13-211,kept
+13-210+13-211,tire retreading,procedure,PROCEDURE_FOR,tire,component,13-211,kept
+13-210+13-211,t,procedure,PROCEDURE_FOR,tire,component,,rejected:schema
+13-210+13-211,tire manufacturer,entity,CAUSES,tire discard,hazard,,rejected:schema
+13-216+13-217,aircraft tube,component,PART_OF,aircraft tire,component,13-216;13-217,kept
+13-216+13-217,aircraft tube,component,USES_MATERIAL,natural rubber compound,material,13-216,kept
+13-216+13-217,aircraft tube,component,CONTROLS,inflation air,material,13-216,kept
+13-216+13-217,aircraft tube,component,CAUSES,leakage,hazard,13-216,kept
+13-216+13-217,aircraft tube,component,CAUSES,failure,hazard,13-217,kept
+13-216+13-217,aircraft tube,component,What,natural rubber compound,material,,rejected:schema
+13-222+13-223,tire,component,PART_OF,aircraft landing gear systems,system,13-222;13-223,kept
+13-222+13-223,tire,component,PART_OF,aircraft tires and tubes,system,13-222;13-223,kept
+13-222+13-223,tire,component,PART_OF,tubeless tires,system,13-222;13-223,kept
+13-222+13-223,tire,component,USES_MATERIAL,denatured alcohol,material,13-222,kept
+13-222+13-223,tire,component,INSPECTION_OF,tire bead area,component,,rejected:type_mismatch
+13-222+13-223,tire,component,INSPECTION_OF,inside of the tire,component,,rejected:type_mismatch
+13-228+13-229,tire balancing,procedure,PROCEDURE_FOR,tire and wheel assembly,component,13-228;13-229,kept
+13-228+13-229,tire and wheel assembly,component,PART_OF,aircraft landing gear systems,system,13-228;13-229,kept
+13-228+13-229,static balance,inspection,INSPECTION_OF,tire and wheel assembly,component,13-228,kept
+13-228+13-229,balance stand,tool,REQUIRES_TOOL,tire balancing,procedure,,rejected:type_mismatch
+13-228+13-229,permanent weights,material,USES_MATERIAL,tire and wheel assembly,component,,rejected:type_mismatch
+13-228+13-229,adhesive wheel weights,material,USES_MATERIAL,tire and wheel assembly,component,,rejected:type_mismatch
+13-234+13-235,aircraft tires,component,PART_OF,landing gear system,system,13-234;13-235,kept
+13-234+13-235,tire damage,hazard,CAUSES,takeoff tire failure,hazard,13-234,kept
+13-234+13-235,foreign object,hazard,CAUSES,tire damage,hazard,13-234,kept
+13-234+13-235,preflight inspection,procedure,PROCEDURE_FOR,tires,component,13-234,kept
+13-234+13-235,flat spot,hazard,CAUSES,tire failure,hazard,13-234,kept
+13-234+13-235,heavy braking,procedure,PROCEDURE_FOR,takeoff,procedure,13-234,kept

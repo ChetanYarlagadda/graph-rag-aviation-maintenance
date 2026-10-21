@@ -1,0 +1,273 @@
+head,relation,tail,chunks
+landing gear,PART_OF,hydraulic system,12-001
+flap,PART_OF,hydraulic system,12-001
+flight control surface,PART_OF,hydraulic system,12-001
+brake,PART_OF,hydraulic system,12-001
+filter,PART_OF,hydraulic system,12-019;12-020
+hydraulic fluid,USES_MATERIAL,cleaning solvent,12-019
+hydraulic line,CONNECTED_TO,hydraulic fitting,12-019;12-020
+hydraulic system,CAUSES,particulate contamination,12-020
+selector valve,PART_OF,open center hydraulic system,12-025
+pump,POWERED_BY,actuating mechanism,12-025;12-026
+compensator,CONTROLS,pump,12-026
+reservoir,PART_OF,hydraulic system,12-031;12-032
+finger strainer,PART_OF,reservoir,12-031;12-032
+reservoir,USES_MATERIAL,hydraulic fluid,12-031;12-032
+reservoir,CONNECTED_TO,pump,12-031;12-032
+small piston,PART_OF,reservoir,12-037
+reservoir,CONNECTED_TO,pump suction port,12-037
+reservoir,CONNECTED_TO,return port,12-037
+reservoir,CONNECTED_TO,pressurizing port,12-037
+reservoir,CONNECTED_TO,overboard drain port,12-037
+reservoir,CONNECTED_TO,bleed port,12-037
+micron-type filter assembly,PART_OF,hydraulic power system,12-043;12-044
+micron element,PART_OF,micron-type filter assembly,12-043;12-044
+micron element,CAUSES,clogged filter element,12-043
+spring-loaded relief valve,CONNECTED_TO,filter head,12-043
+power-driven pump,PART_OF,hydraulic power system,12-049
+hand pump,PART_OF,hydraulic power system,12-049;12-050
+power-driven pump,POWERED_BY,engine,12-049
+power-driven pump,POWERED_BY,electric motor,12-049
+power-driven pump,POWERED_BY,air,12-049
+gear-type power pump,PART_OF,hydraulic power system,12-055
+gear-type power pump,POWERED_BY,aircraft engine,12-055
+gear-type power pump,CONNECTED_TO,reservoir,12-055
+gear-type power pump,CONNECTED_TO,pressure line,12-055
+gerotor pump,PART_OF,hydraulic power system,12-055;12-056
+vane pump,PART_OF,hydraulic power system,12-061
+vane pump,PART_OF,power-driven pump,12-061
+vane pump,CONNECTED_TO,pump inlet port,12-061
+vane pump,CONNECTED_TO,pump outlet port,12-061
+variable-displacement pump,PART_OF,hydraulic power system,12-062
+selector valve,PART_OF,hydraulic power system,12-067;12-068
+selector valve,CONTROLS,hydraulic actuating cylinder,12-067
+selector valve,CONNECTED_TO,actuating unit,12-067;12-068
+selector valve,USES_MATERIAL,hydraulic fluid,12-067;12-068
+four-way valve,PART_OF,hydraulic power system,12-068
+four-way valve,CONNECTED_TO,hydraulic system,12-068
+sequence valve,PART_OF,flow control valve,12-073;12-074
+landing gear,PART_OF,hydraulic power system,12-073
+sequence valve,CONTROLS,primary actuator,12-073;12-074
+sequence valve,USES_MATERIAL,hydraulic fluid,12-073;12-074
+pressure relief valve,PART_OF,hydraulic power system,12-079;12-080
+pressure relief valve,CAUSES,component failure,12-079
+pressure relief valve,CONTROLS,hydraulic pressure,12-079;12-080
+pressure relief valve,USES_MATERIAL,hydraulic fluid,12-079;12-080
+pressure relief valve,CONNECTED_TO,reservoir return line,12-079
+shuttle valve,PART_OF,hydraulic power system,12-085
+shuttle valve,CONNECTED_TO,alternate system,12-085
+shuttle valve,CONNECTED_TO,normal system,12-085
+shutoff valve,CONTROLS,pressure switch,12-085;12-086
+actuating cylinder,PART_OF,hydraulic power system,12-091;12-092
+actuating cylinder,PART_OF,hydraulic pneumatic power system,12-091;12-092
+actuating cylinder,PART_OF,linear actuator,12-091;12-092
+cylinder housing,PART_OF,actuating cylinder,12-091
+piston rod,PART_OF,actuating cylinder,12-091
+seal,PART_OF,actuating cylinder,12-091
+power transfer unit,PART_OF,hydraulic power system,12-097
+hydraulic motor-driven generator,PART_OF,hydraulic power system,12-098
+power transfer unit,CONNECTED_TO,hydraulic pump,12-097
+power transfer unit,CONNECTED_TO,hydraulic motor,12-097
+power transfer unit,USES_MATERIAL,hydraulic fluid,12-097
+hydraulic motor-driven generator,CONTROLS,output frequency,12-098
+o-ring,PART_OF,hydraulic power system,12-103;12-104
+o-ring,USES_MATERIAL,mil-h-5606 fluid,12-103
+o-ring,USES_MATERIAL,hydrocarbon fluid,12-103
+wiper,PART_OF,hydraulic power system,12-109
+wiper,CAUSES,dirt entering the system,12-109
+wiper,PREVENTS,piston shaft scoring,12-109
+boeing 737 next generation,POWERED_BY,hydraulic system,12-110
+system a,POWERED_BY,hydraulic system,12-109;12-110
+system b,POWERED_BY,hydraulic system,12-110
+standby hydraulic system,PART_OF,boeing 737 next generation hydraulic system,12-115
+standby hydraulic system,CONTROLS,thrust reverser,12-115
+standby hydraulic system,CONTROLS,rudder,12-115
+standby hydraulic system,CONTROLS,leading edge flap and slat,12-115
+standby hydraulic system,CONTROLS,standby yaw damper,12-115
+center hydraulic system,PART_OF,boeing 777 hydraulic system,12-121;12-122
+air bottle,PART_OF,high-pressure pneumatic system,12-127;12-128
+charging valve,PART_OF,high-pressure pneumatic system,12-127
+control valve,PART_OF,high-pressure pneumatic system,12-127;12-128
+air bottle,USES_MATERIAL,air,12-127;12-128
+control valve,CONTROLS,emergency air brake,12-127;12-128
+emergency backup system,PART_OF,high-pressure pneumatic system,12-133;12-134
+landing gear extension,PROCEDURE_FOR,emergency landing gear extension system,12-133;12-134
+nitrogen bottle,CONNECTED_TO,outlet valve,12-133
+outlet valve,POWERED_BY,nitrogen bottle,12-133
+emergency landing gear extension system,USES_MATERIAL,nitrogen,12-133;12-134
+landing gear handle,CONTROLS,outlet valve,12-133;12-134
+air compressor,PART_OF,pneumatic power system,12-139
+lubricating oil level check,PROCEDURE_FOR,air compressor,12-139
+pneumatic system purging,PROCEDURE_FOR,pneumatic power system,12-139
+air bottle,USES_MATERIAL,nitrogen,12-139
+tricycle-type landing gear,PART_OF,aircraft landing gear,13-006
+bogie,PART_OF,main landing gear,13-006
+triple bogie main gear,PART_OF,boeing 777,13-006
+air/oil shock strut,PART_OF,tricycle-type landing gear,13-006
+retraction and safety device,PART_OF,tricycle-type landing gear,13-006
+steering system,PART_OF,tricycle-type landing gear,13-006
+bungee cord,PART_OF,non-shock absorbing landing gear,13-012
+bungee cord,CONNECTED_TO,flexing gear assembly,13-012
+bungee cord,USES_MATERIAL,elastic rubber,13-012
+donut-type rubber cushion,USES_MATERIAL,solid rubber,13-012
+shock strut,PART_OF,landing gear,13-018;13-019
+shock strut,CONTROLS,fluid flow,13-018;13-019
+shock strut,USES_MATERIAL,hydraulic fluid,13-018
+shock strut,PART_OF,landing gear,13-024;13-025
+service valve,PART_OF,shock strut,13-024;13-025
+service valve swivel nut,CONTROLS,inflation,13-024
+toe-in check,PROCEDURE_FOR,landing gear alignment,13-030
+toe-out check,PROCEDURE_FOR,landing gear alignment,13-030
+aluminum plate,PART_OF,landing gear alignment,13-030
+straight edge,USES_MATERIAL,grease,13-030
+camber check,PROCEDURE_FOR,wheel alignment,13-030
+shuttle valve,PART_OF,small aircraft retraction system,13-036;13-037
+restrictor,CONNECTED_TO,nose wheel actuator,13-036
+gear-up check valve,USES_MATERIAL,hydraulic fluid,13-036;13-037
+hydraulic gear pump,POWERED_BY,electric motor,13-036;13-037
+emergency extension system,PROCEDURE_FOR,landing gear,13-042;13-043
+free-fall valve,USES_MATERIAL,hydraulic fluid,13-042
+emergency release handle,CONNECTED_TO,gear uplock,13-042;13-043
+emergency extension system,CAUSES,free fall,13-043
+emergency extension system,REQUIRES_TOOL,emergency release handle,13-042;13-043
+landing gear position indicator,PART_OF,landing gear safety device,13-048;13-049
+landing gear position indicator,USES_MATERIAL,light,13-048;13-049
+landing gear position indicator,CAUSES,gear not down and locked,13-049
+landing gear switch,PART_OF,landing gear system,13-054
+landing gear door,PART_OF,landing,13-054;13-055
+landing gear actuating cylinder,PART_OF,landing gear system,13-054
+hydraulic latch cylinder,PART_OF,landing gear door latch,13-055
+latch hook,PART_OF,landing gear door latch,13-055
+landing gear retraction test,PROCEDURE_FOR,landing gear system,13-060;13-061
+landing gear retraction test,PROCEDURE_FOR,landing gear component,13-060
+landing gear retraction test,PROCEDURE_FOR,landing gear linkage,13-060;13-061
+landing gear retraction test,PROCEDURE_FOR,emergency back-up extension system,13-060
+landing gear retraction test,PROCEDURE_FOR,landing gear door,13-061
+landing gear retraction test,PROCEDURE_FOR,landing gear switch,13-061
+metering valve,PART_OF,nose wheel steering system,13-066;13-067
+steering cylinder a,PART_OF,nose wheel steering system,13-066;13-067
+steering spindle,CONNECTED_TO,nose gear shock strut,13-066
+steering spindle,CONTROLS,nose wheel turn,13-066;13-067
+orifice rod,CONNECTED_TO,scissor follow-up link,13-067
+vane-type shimmy damper,PART_OF,nose wheel steering system,13-072
+vane-type shimmy damper,CONTROLS,nose gear oscillation,13-072
+outboard wheel half,PART_OF,aircraft wheel,13-078;13-079
+outboard wheel half,CONNECTED_TO,inboard wheel half,13-078
+outboard wheel half,USES_MATERIAL,air,13-079
+outboard wheel half,CAUSES,wheel assembly explosion,13-079
+tire,PART_OF,wheel assembly,13-084
+wheel assembly,PART_OF,aircraft wheel,13-084;13-085
+aircraft wheel,PART_OF,landing gear system,13-084;13-085
+off aircraft wheel inspection,PROCEDURE_FOR,wheel assembly,13-084;13-085
+off aircraft wheel inspection,REQUIRES_TOOL,soft brush,13-085
+wheel bearing,PART_OF,wheel assembly,13-085
+wheel,PART_OF,aircraft wheel,13-090;13-091
+dye penetrant inspection,INSPECTION_OF,bead area,13-090
+eddy current inspection,INSPECTION_OF,bead seat area,13-090
+wheel brake disc drive key area,CAUSES,crack,13-090;13-091
+fusible plug,CAUSES,air release,13-091
+disc brake,PART_OF,aircraft brake,13-097
+caliper,PART_OF,disc brake,13-097
+disc,CONNECTED_TO,caliper,13-097
+caliper assembly,PART_OF,single disc brake,13-102;13-103
+anchor bolt,CONNECTED_TO,torque plate bushing,13-102
+regular inspection,PROCEDURE_FOR,single disc brake,13-102
+segmented rotor-disc brake,PART_OF,aircraft landing gear system,13-108;13-109
+rotor,CONNECTED_TO,stator,13-108;13-109
+stator,CONNECTED_TO,rotor,13-108;13-109
+backing plate,CONNECTED_TO,rotor stack,13-108
+independent master cylinder,PART_OF,brake actuating system,13-115
+independent master cylinder,CONNECTED_TO,rudder pedal,13-115
+independent master cylinder,USES_MATERIAL,hydraulic fluid,13-115
+independent master cylinder,PART_OF,brake actuating system,13-120;13-121
+vented plug,CONNECTED_TO,servicing port,13-120
+compensating port,CONNECTED_TO,reservoir,13-120
+boosted brake master cylinder,CONNECTED_TO,rudder pedal,13-121
+boosted brake system,CAUSES,heavy braking,13-121
+power brake,PART_OF,aircraft brake,13-126;13-127
+slide,CONNECTED_TO,compensating chamber,13-126
+slide,POWERED_BY,brake pressure fluid,13-126;13-127
+metering valve,CONTROLS,brake system,13-126;13-127
+auto brake,PROCEDURE_FOR,landing gear retraction,13-127
+brake valve feel augmentation unit,USES_MATERIAL,brake pressure fluid,13-127
+brake debooster cylinder,PART_OF,emergency brake system,13-132;13-133
+brake debooster cylinder,CONNECTED_TO,control valve,13-132
+brake debooster cylinder,CONNECTED_TO,anti-skid valve,13-132
+brake debooster cylinder,USES_MATERIAL,hydraulic system pressure,13-132;13-133
+brake debooster cylinder,CONTROLS,brake assembly,13-132;13-133
+lockout debooster,CAUSES,hydraulic fluid loss,13-133
+anti-skid control unit,PART_OF,aircraft brake,13-138;13-139
+wheel sensor,CONNECTED_TO,anti-skid control unit,13-138;13-139
+anti-skid control unit,POWERED_BY,dc system,13-138;13-139
+anti-skid control unit,CONTROLS,brake system,13-138;13-139
+anti-skid control unit,USES_MATERIAL,dc voltage,13-139
+auto brake valve,PART_OF,aircraft brake,13-144
+anti-skid system,CONTROLS,brake pressure,13-144
+auto brake valve,POWERED_BY,anti-skid system,13-144
+ground test,PROCEDURE_FOR,anti-skid system,13-145
+master cylinder,PART_OF,brake system,13-156;13-157
+bleed port,CONNECTED_TO,brake assembly,13-156
+brake reservoir,USES_MATERIAL,brake fluid,13-156;13-157
+bleeding master cylinder brake system,PROCEDURE_FOR,brake system,13-156;13-157
+bleeding master cylinder brake system,REQUIRES_TOOL,brake bleeder pot,13-157
+brake fluid,CAUSES,air bubble,13-157
+brake assembly,PART_OF,aircraft landing gear system,13-162;13-163
+bolt and threaded connection,PART_OF,brake assembly,13-162
+brake wear pad,PART_OF,brake assembly,13-163
+uneven wear,CAUSES,brake failure,13-162;13-163
+crack,CAUSES,brake failure,13-162;13-163
+brake lining replacement,PROCEDURE_FOR,brake assembly,13-168;13-169
+goodyear single disc brake assembly,PART_OF,aircraft landing gear system,13-168
+cleveland brake assembly,PART_OF,aircraft landing gear system,13-169
+anti-rattle clip,CONNECTED_TO,wheel,13-168
+brake disc,PART_OF,brake system,13-174
+warped disc,CAUSES,chattering,13-174
+disc stack,CONNECTED_TO,brake disc,13-174
+overheated disc,CAUSES,chattering,13-174
+type vii tire,PART_OF,aircraft tire classification,13-180
+type viii tire,PART_OF,aircraft tire classification,13-180
+tire diameter,USES_MATERIAL,inch,13-180
+tire section width,USES_MATERIAL,inch,13-180
+ply rating,CAUSES,tire strength,13-181
+tire ply,PART_OF,tire construction,13-181
+flipper,PART_OF,tire,13-186
+chafer,PART_OF,tire,13-186
+carcass ply,PART_OF,tire,13-186;13-187
+radial tire,PART_OF,tire,13-186;13-187
+bia tire,PART_OF,tire,13-187
+tread reinforcing ply,PART_OF,tire,13-187
+tire condition,CAUSES,internal damage,13-192;13-193
+tire,PART_OF,aircraft landing gear system,13-192;13-193
+tire pressure,INSPECTION_OF,tire,13-192;13-193
+tire,PART_OF,aircraft landing gear system,13-198;13-199
+tread condition,INSPECTION_OF,tire,13-198;13-199
+foreign object,CAUSES,tire unairworthy,13-198
+flat spot,CAUSES,tire unairworthy,13-198;13-199
+tread undercutting,CAUSES,tire unairworthy,13-198
+cut across tread rib,CAUSES,tire unairworthy,13-198
+tire and wheel assembly,PART_OF,aircraft landing gear system,13-204;13-205
+tire,PART_OF,tire and wheel assembly,13-204;13-205
+valve core,PART_OF,tire,13-204
+tire removal,PROCEDURE_FOR,tire and wheel assembly,13-204;13-205
+tire,PART_OF,aircraft landing gear system,13-210;13-211
+tire inspection,INSPECTION_OF,tire,13-210
+tire repair,PROCEDURE_FOR,tire,13-211
+tire retreading,PROCEDURE_FOR,tire,13-211
+aircraft tube,PART_OF,aircraft tire,13-216;13-217
+aircraft tube,USES_MATERIAL,natural rubber compound,13-216
+aircraft tube,CONTROLS,inflation air,13-216
+aircraft tube,CAUSES,leakage,13-216
+aircraft tube,CAUSES,failure,13-217
+tire,PART_OF,aircraft landing gear system,13-222;13-223
+tire,PART_OF,aircraft tire and tube,13-222;13-223
+tire,PART_OF,tubeless tire,13-222;13-223
+tire,USES_MATERIAL,denatured alcohol,13-222
+tire balancing,PROCEDURE_FOR,tire and wheel assembly,13-228;13-229
+tire and wheel assembly,PART_OF,aircraft landing gear system,13-228;13-229
+static balance,INSPECTION_OF,tire and wheel assembly,13-228
+aircraft tire,PART_OF,landing gear system,13-234;13-235
+tire damage,CAUSES,takeoff tire failure,13-234
+foreign object,CAUSES,tire damage,13-234
+preflight inspection,PROCEDURE_FOR,tire,13-234
+flat spot,CAUSES,tire failure,13-234
+heavy braking,PROCEDURE_FOR,takeoff,13-234

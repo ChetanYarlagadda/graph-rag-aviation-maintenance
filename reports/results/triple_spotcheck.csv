@@ -1,0 +1,41 @@
+item,window,head,head_type,relation,tail,tail_type,provenance,status,label,note
+1,13-168+13-169,brake linings replacement,procedure,PROCEDURE_FOR,brake assembly,component,13-168;13-169,kept,supported,
+2,13-216+13-217,aircraft tube,component,CAUSES,failure,hazard,13-217,kept,partly,creases cause tube failure; the tube is not the cause
+3,13-138+13-139,anti-skid control unit,component,USES_MATERIAL,dc voltage,material,13-139,kept,partly,DC voltage is a signal not a material
+4,13-018+13-019,shock strut,component,PART_OF,landing gear,system,13-018;13-019,kept,supported,
+5,13-192+13-193,tire condition,hazard,CAUSES,internal damage,hazard,13-192;13-193,kept,partly,improper inflation (not tire condition) causes internal damage
+6,13-084+13-085,wheel bearing,component,PART_OF,wheel assembly,component,13-085,kept,supported,
+7,12-127+12-128,air bottle,component,USES_MATERIAL,air,material,12-127;12-128,kept,supported,
+8,13-120+13-121,compensating port,component,CONNECTED_TO,reservoir,component,13-120,kept,supported,
+9,12-085+12-086,shuttle valve,component,PART_OF,hydraulic power system,system,12-085,kept,supported,true but generic
+10,13-198+13-199,tread undercutting,hazard,CAUSES,tire unairworthy,hazard,13-198,kept,supported,stated in the chunk (cuts and tread undercutting render a tire unairworthy)
+11,13-156+13-157,bleeding master cylinder brake systems,procedure,REQUIRES_TOOL,brake bleeder pot,tool,13-157,kept,supported,
+12,13-108+13-109,segmented rotor-disc brakes,system,PART_OF,aircraft landing gear systems,system,13-108;13-109,kept,supported,true but generic
+13,13-156+13-157,bleeding master cylinder brake systems,procedure,PROCEDURE_FOR,brake system,system,13-156;13-157,kept,supported,
+14,13-042+13-043,emergency extension system,procedure,PROCEDURE_FOR,landing gear,component,13-042;13-043,kept,partly,the emergency extension system is a system not a procedure
+15,12-139+13-001,air compressor,component,PART_OF,pneumatic power system,system,12-139,kept,supported,
+16,12-037+12-038,small piston,component,PART_OF,reservoir,component,12-037,kept,supported,
+17,12-025+12-026,selector valve,component,PART_OF,open center hydraulic system,system,12-025,kept,supported,
+18,13-078+13-079,outboard wheel half,component,PART_OF,aircraft wheels,component,13-078;13-079,kept,supported,
+19,12-091+12-092,actuating cylinder,component,PART_OF,hydraulic power systems,system,12-091;12-092,kept,supported,true but generic
+20,13-108+13-109,backing plate,component,CONNECTED_TO,rotor stack,component,13-108,kept,partly,rotors are pressed against the backing plate; not a fluid or signal connection
+21,12-067+12-068,four-way valve,component,CONNECTED_TO,hydraulic system,system,12-068,kept,supported,
+22,13-024+13-025,service valve swivel nut,component,CONTROLS,inflation,hazard,13-024,kept,partly,swivel nut controls air flow; inflation typed as a hazard
+23,13-156+13-157,bleed port,component,CONNECTED_TO,brake assembly,component,13-156,kept,partly,bleed port is part of the brake assembly
+24,13-084+13-085,off aircraft wheel inspection,procedure,REQUIRES_TOOL,soft brush,tool,13-085,kept,supported,
+25,12-091+12-092,piston rod,component,PART_OF,actuating cylinder,component,12-091,kept,supported,
+26,12-019+12-020,hydraulic system,system,CAUSES,particulate contamination,hazard,12-020,kept,unsupported,contamination enters the system; the system does not cause it
+27,12-133+12-134,landing gear extension,procedure,PROCEDURE_FOR,emergency landing gear extension system,system,12-133;12-134,kept,partly,direction and types reversed
+28,13-186+13-187,radial tire,component,PART_OF,tire,component,13-186;13-187,kept,unsupported,a radial tire is a kind of tire not a part of one
+29,13-138+13-139,anti-skid control unit,component,CONTROLS,brake system,system,13-138;13-139,kept,supported,
+30,13-216+13-217,aircraft tube,component,PART_OF,aircraft tire,component,13-216;13-217,kept,supported,
+31,13-060+13-061,landing gear retraction test,procedure,PROCEDURE_FOR,landing gear switches,component,13-061,kept,supported,
+32,13-030+13-031,toe-out check,procedure,PROCEDURE_FOR,landing gear alignment,system,13-030,kept,supported,
+33,13-006+13-007,triple bogie main gear,component,PART_OF,boeing 777,system,13-006,kept,supported,
+34,13-126+13-127,brake valve feel augmentation unit,component,USES_MATERIAL,brake pressure fluid,material,13-127,kept,unsupported,the feel unit uses springs and pistons; fluid use not stated
+35,12-103+12-104,O-ring,component,USES_MATERIAL,hydrocarbon fluid,material,12-103,kept,partly,O-rings are compatible with hydrocarbon fluid
+36,13-054+13-055,hydraulic latch cylinder,component,PART_OF,landing gear door latch,component,13-055,kept,supported,
+37,13-180+13-181,ply rating,component,CAUSES,tire strength,hazard,13-181,kept,unsupported,ply rating conveys strength; strength typed as a hazard
+38,12-115+12-116,standby hydraulic system,system,CONTROLS,leading edge flaps and slats,component,12-115,kept,partly,the standby system powers (not controls) the flaps and slats
+39,12-091+12-092,seals,component,PART_OF,actuating cylinder,component,12-091,kept,supported,
+40,13-216+13-217,aircraft tube,component,CAUSES,leakage,hazard,13-216,kept,unsupported,the passage says tubes hold air with minimal leakage

@@ -1,0 +1,298 @@
+key,name,type,aliases,n_triples,df,idf
+actuating cylinder,actuating cylinder,component,,6,13,4.2905
+actuating mechanism,actuating mechanism,component,,1,3,5.5433
+actuating unit,actuating unit,component,,1,6,4.9837
+air,air,material,,3,82,2.5107
+air bottle,air bottle,component,,3,4,5.3202
+air bubble,air bubbles,hazard,,1,5,5.1378
+air compressor,air compressor,component,,2,2,5.831
+air release,air release,hazard,,1,0,0.0
+air/oil shock strut,air/oil shock struts,component,,1,1,6.2364
+aircraft brake,aircraft brakes,system,,4,82,2.5107
+aircraft engine,aircraft engine,component,,1,3,5.5433
+aircraft landing gear,aircraft landing gear,system,,1,9,4.627
+aircraft landing gear system,aircraft landing gear systems,system,,10,1,6.2364
+aircraft tire,aircraft tire,component,,2,63,2.7707
+aircraft tire and tube,aircraft tires and tubes,system,,1,1,6.2364
+aircraft tire classification,aircraft tire classification,system,,2,0,0.0
+aircraft tube,aircraft tube,component,,5,5,5.1378
+aircraft wheel,aircraft wheels,component,,4,26,3.6338
+alternate system,alternate system,system,,1,2,5.831
+aluminum plate,aluminum plates,component,,1,1,6.2364
+anchor bolt,anchor bolts,component,,1,5,5.1378
+anti-rattle clip,anti-rattle clips,component,,1,1,6.2364
+anti-skid control unit,anti-skid control unit,component,,5,7,4.8501
+anti-skid system,anti-skid system,system,,3,13,4.2905
+anti-skid valve,anti-skid valve,component,,1,2,5.831
+auto brake,auto brake,procedure,,1,3,5.5433
+auto brake valve,auto brake valve,component,,2,1,6.2364
+backing plate,backing plate,component,,1,2,5.831
+bead area,bead area,component,,1,5,5.1378
+bead seat area,bead seat area,component,,1,6,4.9837
+bia tire,bias tire,component,,1,5,5.1378
+bleed port,bleed port,component,,2,8,4.7324
+bleeding master cylinder brake system,bleeding master cylinder brake systems,procedure,,2,4,5.3202
+boeing 737 next generation,boeing 737 next generation,system,,1,7,4.8501
+boeing 737 next generation hydraulic system,boeing 737 next generation hydraulic system,system,,1,7,4.8501
+boeing 777,boeing 777,system,,1,11,4.4447
+boeing 777 hydraulic system,boeing 777 hydraulic system,system,,1,9,4.627
+bogie,bogie,component,,1,2,5.831
+bolt and threaded connection,bolt and threaded connections,component,,1,1,6.2364
+boosted brake master cylinder,boosted brake master cylinder,component,,1,1,6.2364
+boosted brake system,boosted brake system,system,,1,1,6.2364
+brake,brakes,component,,1,122,2.1174
+brake actuating system,brake actuating systems,system,,2,15,4.157
+brake assembly,brake assembly,component,,6,42,3.1684
+brake bleeder pot,brake bleeder pot,tool,,1,1,6.2364
+brake debooster cylinder,brake debooster cylinder,component,,5,2,5.831
+brake disc,brake disc,component,,2,12,4.3646
+brake failure,brake failure,hazard,,2,2,5.831
+brake fluid,brake fluid,material,,2,6,4.9837
+brake lining replacement,brake linings replacement,procedure,,1,1,6.2364
+brake pressure,brake pressure,material,,1,11,4.4447
+brake pressure fluid,brake pressure fluid,material,,2,1,6.2364
+brake reservoir,brake reservoir,component,,1,1,6.2364
+brake system,brake system,system,,5,44,3.1229
+brake valve feel augmentation unit,brake valve feel augmentation unit,component,,1,1,6.2364
+brake wear pad,brake wear pads,component,,1,1,6.2364
+bungee cord,bungee cord,component,,3,1,6.2364
+caliper,caliper,component,,2,8,4.7324
+caliper assembly,caliper assembly,component,,1,1,6.2364
+camber check,camber check,procedure,,1,0,0.0
+carcass ply,carcass plies,component,,1,7,4.8501
+center hydraulic system,center hydraulic system,system,,1,7,4.8501
+chafer,chafers,component,,1,2,5.831
+charging valve,charging valve,component,,1,1,6.2364
+chattering,chattering,hazard,,2,1,6.2364
+cleaning solvent,cleaning solvent,material,,1,1,6.2364
+cleveland brake assembly,cleveland brake assembly,component,,1,1,6.2364
+clogged filter element,clogged filter element,hazard,,1,0,0.0
+compensating chamber,compensating chamber,component,,1,1,6.2364
+compensating port,compensating port,component,,1,3,5.5433
+compensator,compensator,component,,1,11,4.4447
+component failure,component failure,hazard,,1,1,6.2364
+control valve,control valve,component,,3,42,3.1684
+crack,cracks,hazard,,2,19,3.9339
+cut across tread rib,cut across tread rib,hazard,,1,0,0.0
+cylinder housing,cylinder housing,component,,1,2,5.831
+dc system,dc system,system,,1,1,6.2364
+dc voltage,dc voltage,material,,1,1,6.2364
+denatured alcohol,denatured alcohol,material,,1,2,5.831
+dirt entering the system,dirt entering the system,hazard,,1,0,0.0
+disc,disc,component,,1,31,3.4639
+disc brake,disc brake,component,,2,15,4.157
+disc stack,disc stack,component,,1,2,5.831
+donut-type rubber cushion,donut-type rubber cushion,component,,1,1,6.2364
+dye penetrant inspection,dye penetrant inspection,inspection,,1,1,6.2364
+eddy current inspection,eddy current inspection,inspection,,1,1,6.2364
+elastic rubber,elastic rubber,material,,1,1,6.2364
+electric motor,electric motor,component,,2,10,4.5317
+emergency air brake,emergency air brakes,component,,1,1,6.2364
+emergency back-up extension system,emergency back-up extension system,system,,1,1,6.2364
+emergency backup system,emergency backup system,system,,1,3,5.5433
+emergency brake system,emergency brake system,system,,1,6,4.9837
+emergency extension system,emergency extension system,procedure,,3,3,5.5433
+emergency landing gear extension system,emergency landing gear extension system,system,,2,3,5.5433
+emergency release handle,emergency release handle,component,,2,1,6.2364
+engine,engine,component,,1,27,3.5974
+failure,failure,hazard,,1,33,3.4032
+filter,filters,component,,1,28,3.5623
+filter head,filter head,component,,1,2,5.831
+finger strainer,finger strainer,component,,1,3,5.5433
+flap,flaps,component,,1,9,4.627
+flat spot,flat spot,hazard,,2,3,5.5433
+flexing gear assembly,flexing gear assembly,component,,1,1,6.2364
+flight control surface,flight control surfaces,component,,1,3,5.5433
+flipper,flippers,component,,1,1,6.2364
+flow control valve,flow control valves,component,,1,13,4.2905
+fluid flow,fluid flow,hazard,,1,17,4.0392
+foreign object,foreign object,hazard,,2,6,4.9837
+four-way valve,four-way valve,component,,2,1,6.2364
+free fall,free fall,hazard,,1,2,5.831
+free-fall valve,free-fall valve,component,,1,1,6.2364
+fusible plug,fusible plug,component,,1,2,5.831
+gear not down and locked,gear not down and locked,hazard,,1,0,0.0
+gear uplock,gear uplocks,component,,1,4,5.3202
+gear-type power pump,gear-type power pump,component,,4,1,6.2364
+gear-up check valve,gear-up check valve,component,,1,2,5.831
+gerotor pump,gerotor pump,component,,1,2,5.831
+goodyear single disc brake assembly,goodyear single disc brake assembly,component,,1,1,6.2364
+grease,grease,material,,1,9,4.627
+ground test,ground test,procedure,,1,1,6.2364
+hand pump,hand pump,component,,1,7,4.8501
+heavy braking,heavy braking,hazard,,2,7,4.8501
+high-pressure pneumatic system,high-pressure pneumatic system,system,,4,1,6.2364
+hydraulic actuating cylinder,hydraulic actuating cylinder,component,,1,1,6.2364
+hydraulic fitting,hydraulic fittings,component,,1,1,6.2364
+hydraulic fluid,hydraulic fluid,material,,10,83,2.4988
+hydraulic fluid loss,hydraulic fluid loss,hazard,,1,0,0.0
+hydraulic gear pump,hydraulic gear pump,component,,1,2,5.831
+hydraulic latch cylinder,hydraulic latch cylinder,component,,1,1,6.2364
+hydraulic line,hydraulic lines,component,,1,7,4.8501
+hydraulic motor,hydraulic motor,component,,1,3,5.5433
+hydraulic motor-driven generator,hydraulic motor-driven generator,component,,2,1,6.2364
+hydraulic pneumatic power system,hydraulic & pneumatic power systems,system,,1,0,0.0
+hydraulic power system,hydraulic power systems,system,,17,83,2.4988
+hydraulic pressure,hydraulic pressure,material,,1,19,3.9339
+hydraulic pump,hydraulic pump,component,,1,22,3.7941
+hydraulic system,hydraulic system,system,,11,107,2.2475
+hydraulic system pressure,hydraulic system pressure,material,,1,11,4.4447
+hydrocarbon fluid,hydrocarbon fluid,material,,1,1,6.2364
+inboard wheel half,inboard wheel half,component,,1,5,5.1378
+inch,inches,material,,2,12,4.3646
+independent master cylinder,independent master cylinder,component,,4,6,4.9837
+inflation,inflation,hazard,,1,15,4.157
+inflation air,inflation air,material,,1,2,5.831
+internal damage,internal damage,hazard,,1,2,5.831
+landing,landing,system,,1,113,2.1934
+landing gear,landing gear,component,,5,93,2.3863
+landing gear actuating cylinder,landing gear actuating cylinders,component,,1,1,6.2364
+landing gear alignment,landing gear alignment,system,,3,23,3.7515
+landing gear component,landing gear component,component,,1,2,5.831
+landing gear door,landing gear doors,component,,2,8,4.7324
+landing gear door latch,landing gear door latch,component,,2,3,5.5433
+landing gear extension,landing gear extension,procedure,,1,5,5.1378
+landing gear handle,landing gear handle,component,,1,1,6.2364
+landing gear linkage,landing gear linkage,component,,1,2,5.831
+landing gear position indicator,landing gear position indicators,component,,3,3,5.5433
+landing gear retraction,landing gear retraction,system,,1,7,4.8501
+landing gear retraction test,landing gear retraction test,procedure,,6,2,5.831
+landing gear safety device,landing gear safety devices,system,,1,7,4.8501
+landing gear switch,landing gear switches,component,,2,1,6.2364
+landing gear system,landing gear system,system,,5,18,3.9852
+latch hook,latch hook,component,,1,1,6.2364
+leading edge flap and slat,leading edge flaps and slats,component,,1,3,5.5433
+leakage,leakage,hazard,,1,12,4.3646
+light,light,material,,1,39,3.2407
+linear actuator,linear actuators,component,,1,4,5.3202
+lockout debooster,lockout debooster,component,,1,1,6.2364
+lubricating oil level check,lubricating oil level check,procedure,,1,0,0.0
+main landing gear,main landing gear,component,,1,11,4.4447
+master cylinder,master cylinder,component,,1,16,4.0964
+metering valve,metering valve,component,,2,13,4.2905
+micron element,micron element,component,,2,2,5.831
+micron-type filter assembly,micron-type filter assembly,component,,2,1,6.2364
+mil-h-5606 fluid,mil-h-5606 fluid,material,,1,1,6.2364
+natural rubber compound,natural rubber compound,material,,1,2,5.831
+nitrogen,nitrogen,material,,2,17,4.0392
+nitrogen bottle,nitrogen bottles,component,,2,1,6.2364
+non-shock absorbing landing gear,non-shock absorbing landing gear,system,,1,11,4.4447
+normal system,normal system,system,,1,5,5.1378
+nose gear oscillation,nose gear oscillation,hazard,,1,0,0.0
+nose gear shock strut,nose gear shock strut,component,,1,2,5.831
+nose wheel actuator,nose wheel actuator,component,,1,1,6.2364
+nose wheel steering system,nose wheel steering system,system,,3,12,4.3646
+nose wheel turn,nose wheel turn,hazard,,1,1,6.2364
+o-ring,o-ring,component,,3,18,3.9852
+off aircraft wheel inspection,off aircraft wheel inspection,procedure,,2,13,4.2905
+open center hydraulic system,open center hydraulic system,system,,1,2,5.831
+orifice rod,orifice rod,component,,1,1,6.2364
+outboard wheel half,outboard wheel half,component,,4,4,5.3202
+outlet valve,outlet valve,component,,3,2,5.831
+output frequency,output frequency,hazard,,1,1,6.2364
+overboard drain port,overboard drain port,component,,1,1,6.2364
+overheated disc,overheated disc,component,,1,0,0.0
+particulate contamination,particulate contamination,hazard,,1,1,6.2364
+piston rod,piston rod,component,,1,8,4.7324
+piston shaft scoring,piston shaft scoring,hazard,,1,0,0.0
+ply rating,ply rating,component,,1,3,5.5433
+pneumatic power system,pneumatic power system,system,,2,1,6.2364
+pneumatic system purging,pneumatic system purging,procedure,,1,1,6.2364
+power brake,power brakes,component,,1,21,3.8385
+power transfer unit,power transfer unit,component,ptu,4,4,5.3202
+power-driven pump,power-driven pump,component,,5,16,4.0964
+preflight inspection,preflight inspection,procedure,,1,1,6.2364
+pressure line,pressure line,component,,1,6,4.9837
+pressure relief valve,pressure relief valve,component,,5,10,4.5317
+pressure switch,pressure switches,component,,1,8,4.7324
+pressurizing port,pressurizing port,component,,1,1,6.2364
+primary actuator,primary actuator,component,,1,0,0.0
+pump,pump,component,,3,75,2.5989
+pump inlet port,pump inlet port,component,,1,1,6.2364
+pump outlet port,pump outlet port,component,,1,0,0.0
+pump suction port,pump suction port,component,,1,1,6.2364
+radial tire,radial tire,component,,1,11,4.4447
+regular inspection,regular inspection,procedure,,1,1,6.2364
+reservoir,reservoir,component,,12,57,2.8691
+reservoir return line,reservoir return line,component,,1,3,5.5433
+restrictor,restrictor,component,,1,4,5.3202
+retraction and safety device,retraction and safety devices,component,,1,1,6.2364
+return port,return port,component,,1,6,4.9837
+rotor,rotor,component,,2,20,3.8851
+rotor stack,rotor stack,component,,1,0,0.0
+rudder,rudder,component,,1,18,3.9852
+rudder pedal,rudder pedal,component,,2,14,4.2215
+scissor follow-up link,scissor follow-up links,component,,1,1,6.2364
+seal,seals,component,,1,45,3.1009
+segmented rotor-disc brake,segmented rotor-disc brakes,system,,1,5,5.1378
+selector valve,selector valve,component,,5,18,3.9852
+sequence valve,sequence valve,component,,3,10,4.5317
+service valve,service valve,component,,1,5,5.1378
+service valve swivel nut,service valve swivel nut,component,,1,1,6.2364
+servicing port,servicing port,component,,1,1,6.2364
+shock strut,shock strut,component,,5,25,3.6715
+shutoff valve,shutoff valve,component,,1,7,4.8501
+shuttle valve,shuttle valve,component,,4,8,4.7324
+single disc brake,single disc brake,component,,2,7,4.8501
+slide,slide,component,,2,14,4.2215
+small aircraft retraction system,small aircraft retraction system,system,,1,5,5.1378
+small piston,small piston,component,,1,2,5.831
+soft brush,soft brush,tool,,1,1,6.2364
+solid rubber,solid rubber,material,,1,0,0.0
+spring-loaded relief valve,spring-loaded relief valve,component,,1,1,6.2364
+standby hydraulic system,standby hydraulic system,system,,5,1,6.2364
+standby yaw damper,standby yaw damper,component,,1,1,6.2364
+static balance,static balance,inspection,,1,1,6.2364
+stator,stator,component,,2,8,4.7324
+steering cylinder a,steering cylinder a,component,,1,1,6.2364
+steering spindle,steering spindle,component,,2,2,5.831
+steering system,steering systems,component,,1,14,4.2215
+straight edge,straight edge,tool,,1,1,6.2364
+system a,system a,system,,1,19,3.9339
+system b,system b,system,,1,5,5.1378
+takeoff,takeoff,procedure,,1,14,4.2215
+takeoff tire failure,takeoff tire failure,hazard,,1,1,6.2364
+thrust reverser,thrust reversers,component,,1,6,4.9837
+tire,tire,component,,22,82,2.5107
+tire and wheel assembly,tire and wheel assembly,component,,6,8,4.7324
+tire balancing,tire balancing,procedure,,1,2,5.831
+tire condition,tire condition,hazard,,1,1,6.2364
+tire construction,tire construction,system,,1,9,4.627
+tire damage,tire damage,hazard,,2,6,4.9837
+tire diameter,tire diameter,component,,1,2,5.831
+tire failure,tire failure,hazard,,1,6,4.9837
+tire inspection,tire inspection,inspection,,1,17,4.0392
+tire ply,tire ply,component,,1,2,5.831
+tire pressure,tire pressure,inspection,,1,6,4.9837
+tire removal,tire removal,procedure,,1,5,5.1378
+tire repair,tire repair,procedure,,1,4,5.3202
+tire retreading,tire retreading,procedure,,1,0,0.0
+tire section width,tire section width,component,,1,1,6.2364
+tire strength,tire strength,hazard,,1,1,6.2364
+tire unairworthy,tire unairworthy,hazard,,4,1,6.2364
+toe-in check,toe-in check,procedure,,1,0,0.0
+toe-out check,toe-out check,procedure,,1,0,0.0
+torque plate bushing,torque plate bushings,component,,1,1,6.2364
+tread condition,tread condition,inspection,,1,7,4.8501
+tread reinforcing ply,tread reinforcing plies,component,,1,1,6.2364
+tread undercutting,tread undercutting,hazard,,1,2,5.831
+tricycle-type landing gear,tricycle-type landing gear,component,,4,4,5.3202
+triple bogie main gear,triple bogie main gear,component,,1,1,6.2364
+tubeless tire,tubeless tires,system,,1,15,4.157
+type vii tire,type vii tire,component,,1,1,6.2364
+type viii tire,type viii tire,component,,1,2,5.831
+uneven wear,uneven wear,hazard,,1,1,6.2364
+valve core,valve core,component,,1,8,4.7324
+vane pump,vane pump,component,,4,1,6.2364
+vane-type shimmy damper,vane-type shimmy damper,component,,2,1,6.2364
+variable-displacement pump,variable-displacement pump,component,,1,7,4.8501
+vented plug,vented plug,component,,1,1,6.2364
+warped disc,warped disc,component,,1,1,6.2364
+wheel,wheel,component,,2,133,2.0317
+wheel alignment,wheel alignment,system,,1,1,6.2364
+wheel assembly,wheel assembly,component,,4,29,3.5284
+wheel assembly explosion,wheel assembly explosion,hazard,,1,0,0.0
+wheel bearing,wheel bearing,component,,1,5,5.1378
+wheel brake disc drive key area,wheel brake disc drive key area,component,,1,1,6.2364
+wheel sensor,wheel sensor,component,,1,4,5.3202
+wiper,wipers,component,,3,3,5.5433
