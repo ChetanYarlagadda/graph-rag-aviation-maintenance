@@ -1,0 +1,73 @@
+item,label,note
+849fa6c3,correct,
+19686f3d,correct,names the thermal plug core
+abb42308,incorrect,fuse condition right; names the brake metering valve instead of the lockout debooster
+9ec6c164,correct,
+31cb19c1,correct,
+01087b8e,incorrect,misses the compensating port
+9c995f09,correct,
+dc665420,correct,
+60143594,correct,
+8dde6254,incorrect,names the engine compressor section; misses the reservoir pressurization module
+370bf882,incorrect,valve named; where it is needed is missing
+696bd9a5,incorrect,narrates the question; no answer
+563d6f4b,incorrect,narrates; no answer
+21353462,incorrect,system B EDP right; tank number missing
+6de9f4c4,correct,
+69e6c937,incorrect,narrates; no answer
+8b67f4a0,incorrect,misses the reservoir pressurization module
+e4c2275d,correct,
+197ea6cd,incorrect,narrated reply cut off at the token cap
+a9c37286,incorrect,narrates; no answer
+8f19b848,incorrect,anti-skid part answered with the 20 mph cut-off instead of the gear-selector switch
+d5d05315,incorrect,says the excerpts do not contain it
+441baf04,correct,
+013ec822,incorrect,ACMP right; says it draws through the suction port instead of the bottom of the reservoir
+b8d98075,correct,
+0ec26a30,correct,
+ba96a274,incorrect,valve named; where it is needed is missing
+89c7874d,correct,sequence valve opened by a unit contacting its plunger (valve letters mixed up)
+59265ed2,incorrect,narrates; no answer
+8a00e9c4,correct,
+8f8d666a,incorrect,wrong condition and wrong component
+0cb527f8,correct,
+1220c2c9,incorrect,wear check described with the Goodyear wear pin instead of the #40 drill
+5c01edba,incorrect,says the excerpts do not contain it
+465c65b8,incorrect,gives the 1100 psi depressurized value
+42044e23,correct,
+f88f8503,incorrect,describes shuttle movement but not the purpose of isolating the systems
+c04afb97,incorrect,wrong device
+b277d75c,incorrect,feature is a leakage seal instead of the compensating port
+22883f94,correct,
+eb4bc0e9,correct,
+decd3ca7,correct,
+43800853,correct,
+cd4d6625,incorrect,narrated reply cut off at the token cap
+0872c64e,incorrect,says the excerpts do not contain it
+9df4062c,correct,
+4f46a2d4,correct,
+b762793a,correct,
+efd6a2e1,correct,
+401d10cd,incorrect,narrates; no answer
+bceb41e7,incorrect,narrates; no answer
+ca3338ac,incorrect,says the handbook does not give it
+6ddc9164,correct,
+dbca68c6,incorrect,mechanism described as a door linkage instead of a plunger
+5c5938d2,incorrect,wrong reason for anti-skid being off; purpose of auto brake not stated
+1b1fee08,incorrect,does not say the standby pump is an ACMP
+9ac5fd28,incorrect,no seal material named
+294b0499,incorrect,narrated reply cut off at the token cap
+20be4be4,incorrect,narrates; no answer
+bd629865,incorrect,gives the 1100 psi depressurized value
+2ad240ce,incorrect,narrated reply cut off at the token cap
+9e1b5380,correct,
+8141cc72,correct,
+8be73ee4,correct,
+00a83c25,incorrect,narrates; no answer
+b457f6a3,correct,
+db206fcd,correct,
+527edf13,incorrect,series right; reason for closed-center use missing
+00984277,incorrect,series arrangement not stated; wrong reason
+32a4aeda,incorrect,anti-skid part answered with the 20 mph cut-off
+9eafb635,correct,
+ecd669ef,correct,

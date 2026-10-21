@@ -1,0 +1,41 @@
+item,label,note
+1,supported,
+2,partly,creases cause tube failure; the tube is not the cause
+3,partly,DC voltage is a signal not a material
+4,supported,
+5,partly,improper inflation (not tire condition) causes internal damage
+6,supported,
+7,supported,
+8,supported,
+9,supported,true but generic
+10,supported,stated in the chunk (cuts and tread undercutting render a tire unairworthy)
+11,supported,
+12,supported,true but generic
+13,supported,
+14,partly,the emergency extension system is a system not a procedure
+15,supported,
+16,supported,
+17,supported,
+18,supported,
+19,supported,true but generic
+20,partly,rotors are pressed against the backing plate; not a fluid or signal connection
+21,supported,
+22,partly,swivel nut controls air flow; inflation typed as a hazard
+23,partly,bleed port is part of the brake assembly
+24,supported,
+25,supported,
+26,unsupported,contamination enters the system; the system does not cause it
+27,partly,direction and types reversed
+28,unsupported,a radial tire is a kind of tire not a part of one
+29,supported,
+30,supported,
+31,supported,
+32,supported,
+33,supported,
+34,unsupported,the feel unit uses springs and pistons; fluid use not stated
+35,partly,O-rings are compatible with hydrocarbon fluid
+36,supported,
+37,unsupported,ply rating conveys strength; strength typed as a hazard
+38,partly,the standby system powers (not controls) the flaps and slats
+39,supported,
+40,unsupported,the passage says tubes hold air with minimal leakage
