@@ -1,5 +1,7 @@
 # Graph RAG vs Vector RAG on Aviation Maintenance Manuals
 
+[![CI](https://github.com/ChetanYarlagadda/graph-rag-aviation-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/ChetanYarlagadda/graph-rag-aviation-maintenance/actions/workflows/ci.yml)
+
 **Does a knowledge graph extracted by a small local LLM retrieve maintenance-manual evidence better than plain vector
 search, especially for multi-hop questions?** This project builds both pipelines over two chapters of the FAA
 *Aviation Maintenance Technician Handbook - Airframe* and compares them on 60 reference questions with gold evidence
@@ -316,6 +318,7 @@ notebooks/         analysis.ipynb, the walkthrough with tables and example answe
 reports/           figures/ and results/ (every number quoted above)
 tests/             pytest suite on synthetic chunks: parsing helpers, chunking, triple validation, graph linking and
                    retrieval, evidence location, metrics, LLM cache, Cypher export
+.github/workflows/ CI: pyflakes and pytest on every push (CPU-only PyTorch; no handbook, model or Ollama needed)
 docker-compose.yml Neo4j 5 for real use
 ```
 
