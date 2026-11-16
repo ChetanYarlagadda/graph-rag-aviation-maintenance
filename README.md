@@ -214,8 +214,9 @@ BM25 (bm25s)                                -> 1-hop expansion (weight 0.5) -> c
   are mapped to their long form. Chunks link to every entity whose tokens occur in their section path or text.
   `idf(e) = ln((N + 1) / (df(e) + 1)) + 1` over the 375 chunks.
 - **Graph retrieval.** `score(chunk) = sum over linked or expanded entities e it mentions of w(e) * idf(e)`, with
-  `w = 1` for question entities and `0.5` per hop for neighbours; ties broken by vector similarity. Hybrid uses
-  reciprocal rank fusion, `score(d) = sum over lists of 1 / (60 + rank(d))`.
+  `w = 1` for question entities and `0.5` per hop for neighbours; ties broken by vector similarity. The sum is
+  correctly rounded (`math.fsum`), so equal scores tie exactly and do not depend on the order in which entities are
+  visited. Hybrid uses reciprocal rank fusion, `score(d) = sum over lists of 1 / (60 + rank(d))`.
 - **Metrics.** A multi-hop question has two evidence pieces; a piece counts as found if any chunk containing one of its
   quotes is retrieved. recall@k, complete@k, MRR@10; paired bootstrap with Holm correction for retrieval, exact McNemar
   with Holm for answers, Wilson intervals for proportions, Cohen's kappa for grader agreement.

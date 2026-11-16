@@ -206,33 +206,40 @@ class KnowledgeGraph:
         order = np.argsort(-sims)[:fallback_k]
         return [ent_keys[i] for i in order], "dense"
 
+    def chunk_scores(self, weights: dict[str, float], exclude: set[str] | frozenset[str] = frozenset()) -> dict[str, float]:
+        """Chunk id -> sum over the weighted entities the chunk mentions of weight x IDF (chunks in ``exclude`` skipped).
+
+        The sum is correctly rounded (``math.fsum``), so a score does not depend on the order in which the entities are
+        visited: chunks whose contributions are equal get bit-identical scores and the documented tie-break decides
+        between them, not floating-point rounding. (A plain running sum depends on that order, and graph expansion
+        starts from a set of entities whose iteration order changes with Python's string-hash seed.)
+        """
+        parts: dict[str, list[float]] = defaultdict(list)
+        for ent, w in weights.items():
+            for cid in self.mentions.get(ent, ()):
+                if cid not in exclude:
+                    parts[cid].append(w * self.idf[ent])
+        return {cid: math.fsum(p) for cid, p in parts.items()}
+
     def retrieve(self, seeds: list[str], dense_scores: np.ndarray, k: int, hops: int = 1, decay: float = 0.5,
                  max_neighbors: int = 10) -> list[tuple[int, float]]:
         """Chunks scored by sum over mentioned entities of weight x IDF; ties broken by dense similarity."""
-        weights = self.expand({s: 1.0 for s in seeds}, hops, decay, max_neighbors)
-        scores: dict[str, float] = defaultdict(float)
-        for ent, w in weights.items():
-            for cid in self.mentions.get(ent, ()):
-                scores[cid] += w * self.idf[ent]
+        scores = self.chunk_scores(self.expand({s: 1.0 for s in seeds}, hops, decay, max_neighbors))
         ranked = sorted(scores.items(), key=lambda kv: (-kv[1], -float(dense_scores[self.row[kv[0]]]), kv[0]))
         return [(self.row[cid], s) for cid, s in ranked[:k]]
 
     def expand_from_chunks(self, vector_ranked: list[tuple[int, float]], n_seed_chunks: int = 3, decay: float = 0.5,
                            max_neighbors: int = 10) -> list[tuple[int, float]]:
         """Graph expansion of a vector result: keep its top ``n_seed_chunks``, then rank the other chunks by the
-        IDF-weighted neighbours (one relation hop) of the entities those seed chunks mention, fused by RRF with the
-        rest of the vector list. This is how a bridge chunk that shares no words with the question can be reached.
+        IDF-weighted neighbours (one relation hop) of the entities those seed chunks mention (ties broken by chunk id),
+        fused by RRF with the rest of the vector list. This is how a bridge chunk that shares no words with the question
+        can be reached.
         """
         top = vector_ranked[:n_seed_chunks]
         top_ids = {self.chunks[r].chunk_id for r, _ in top}
         ents = {e for cid in top_ids for e in self.chunk_entities.get(cid, ()) if e in self.G and self.G.degree(e) > 0}
         weights = self.expand({e: 1.0 for e in ents}, 1, decay, max_neighbors)
-        nbrs = {e: w for e, w in weights.items() if e not in ents}
-        scores: dict[str, float] = defaultdict(float)
-        for ent, w in nbrs.items():
-            for cid in self.mentions.get(ent, ()):
-                if cid not in top_ids:
-                    scores[cid] += w * self.idf[ent]
+        scores = self.chunk_scores({e: w for e, w in weights.items() if e not in ents}, exclude=top_ids)
         expansion = [(self.row[c], s) for c, s in sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))]
         rest = [x for x in vector_ranked if self.chunks[x[0]].chunk_id not in top_ids]
         fused = [x for x in rrf([rest, expansion]) if self.chunks[x[0]].chunk_id not in top_ids]
