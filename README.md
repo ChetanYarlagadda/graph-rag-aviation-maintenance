@@ -1,6 +1,26 @@
-# Graph RAG vs Vector RAG on Aviation Maintenance Manuals
+<!-- header:start -->
+<div align="center">
+
+<img src=".github/assets/banner.png" alt="Graph RAG lost to plain vector search Graph and vector retrieval compared on 60 questions over two chapters of an FAA maintenance manual." width="100%">
+
+<br>
 
 [![CI](https://github.com/ChetanYarlagadda/graph-rag-aviation-maintenance/actions/workflows/ci.yml/badge.svg)](https://github.com/ChetanYarlagadda/graph-rag-aviation-maintenance/actions/workflows/ci.yml)
+![graph: NetworkX](https://img.shields.io/badge/graph-NetworkX-1b1b1f?style=flat-square)
+![LLM: qwen3:4b via Ollama](https://img.shields.io/badge/LLM-qwen3%3A4b_via_Ollama-1b1b1f?style=flat-square)
+![retrieval: FAISS + BM25](https://img.shields.io/badge/retrieval-FAISS_%2B_BM25-1b1b1f?style=flat-square)
+![data: FAA handbook](https://img.shields.io/badge/data-FAA_handbook-1b1b1f?style=flat-square)
+
+**[Key findings](#key-findings)** · **[Results](#results)** · **[Method](#method)** · **[Limitations](#validation-and-limitations)**
+
+</div>
+<!-- header:end -->
+
+## What this is
+
+In a maintenance manual one answer can span several pages: which pump feeds a unit, which fluid it uses, which seals that fluid needs. This project tests two ways of finding those pages for an AI assistant: a knowledge graph of parts and their relations, built by a small local model, and ordinary similarity search.
+
+On 60 questions from an FAA handbook **the graph lost**: it found the right passage in the top 5 for 47% of simple questions, against 97% for vector search. **Plain keyword search did best.**
 
 **Does a knowledge graph extracted by a small local LLM retrieve maintenance-manual evidence better than plain vector
 search, especially for multi-hop questions?** This project builds both pipelines over two chapters of the FAA
@@ -329,3 +349,9 @@ Code: Copyright (c) 2026 Chetan Sai Yarlagadda, licensed under the GNU Affero Ge
 [LICENSE](LICENSE)), because the project uses PyMuPDF, which is dual-licensed AGPL-3.0 / commercial. Data: the FAA
 handbook is a public-domain U.S. Government work. Models keep their own licenses (qwen3 Apache-2.0,
 bge-small-en-v1.5 MIT).
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://chetansaiyarlagadda.com">Chetan Sai Yarlagadda</a> · <a href="https://github.com/ChetanYarlagadda">more projects</a></sub>
+</div>
