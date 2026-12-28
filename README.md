@@ -295,7 +295,9 @@ pytest
 
 The handbook PDF is cached in `data/raw/`, chunks and embeddings in `data/cache/`, and every LLM reply in
 `data/cache/llm_cache.sqlite`, so a re-run only computes what changed. If `data/labels/reference_labels.csv` and
-`data/labels/triple_labels.csv` exist, the run scores the graders and the triples against them.
+`data/labels/triple_labels.csv` exist, a full run scores the graders and the triples against them, but only if the
+answers and sampled triples are the ones in the saved labelling sheets. After a change that alters them (another model,
+prompt or sample) the scores are left out; delete the labels file to get a new sheet to label.
 
 | Environment variable | Effect |
 |---|---|
@@ -330,6 +332,7 @@ amtgraph/
   evalset.py       reference questions, gold chunks located by verbatim quotes
   qa.py            answer prompt and reference-guided judge
   scoring.py       evidence-piece recall, key-term rule, bootstrap, McNemar, Holm, Wilson, kappa
+  labels.py        labelling sheets, and the check that reference labels still belong to the current items
   neo4j_export.py  graph tables, Cypher export, retrieval query
   figures.py       report figures; plotting.py shared colorblind-safe styling
 scripts/           run_pipeline.py (everything), make_figures.py, load_neo4j.py
@@ -338,7 +341,7 @@ data/labels/       reference labels for answers and triples, and the blind sheet
 notebooks/         analysis.ipynb, the walkthrough with tables and example answers
 reports/           figures/ and results/ (every number quoted above)
 tests/             pytest suite on synthetic chunks: parsing helpers, chunking, triple validation, graph linking and
-                   retrieval, evidence location, metrics, LLM cache, Cypher export
+                   retrieval, evidence location, metrics, LLM cache, label sheets, Cypher export
 .github/workflows/ CI: pyflakes and pytest on every push (CPU-only PyTorch; no handbook, model or Ollama needed)
 docker-compose.yml Neo4j 5 for real use
 ```

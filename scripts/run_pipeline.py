@@ -33,6 +33,7 @@ from amtgraph.evalset import Question, load_questions, locate_evidence  # noqa: 
 from amtgraph.extract import EXTRACT_MAX_TOKENS, extract_window, extraction_windows  # noqa: E402
 from amtgraph.figures import make_all  # noqa: E402
 from amtgraph.graph import KnowledgeGraph, find_acronyms  # noqa: E402
+from amtgraph.labels import sync_sheet  # noqa: E402
 from amtgraph.llm import CachedChat, make_llm_from_env  # noqa: E402
 from amtgraph.neo4j_export import export_cypher, graph_tables  # noqa: E402
 from amtgraph.qa import answer_question, judge_answer  # noqa: E402
@@ -306,8 +307,8 @@ def agreement(ans: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def triple_spotcheck(triples_df: pd.DataFrame, by_id: dict[str, Chunk], labels_dir: Path, write_sheet: bool) -> pd.DataFrame | None:
-    """Random sample of kept triples with their source sentences for a reference check; scored if labels exist."""
+def triple_spotcheck(triples_df: pd.DataFrame, by_id: dict[str, Chunk], labels_dir: Path) -> pd.DataFrame | None:
+    """Random sample of kept triples with their source sentences; joined with the labels if they belong to this sample."""
     kept = triples_df[triples_df.status == "kept"]
     kept = kept.sample(min(N_TRIPLE_CHECK, len(kept)), random_state=0).reset_index(drop=True)
     kept.insert(0, "item", range(1, len(kept) + 1))
@@ -315,11 +316,9 @@ def triple_spotcheck(triples_df: pd.DataFrame, by_id: dict[str, Chunk], labels_d
         " | ".join(s for cid in str(r.provenance).split(";") for s in split_sentences(by_id[cid].text)
                    if set(tokens(r.head)) & set(tokens(s)) or set(tokens(r.tail)) & set(tokens(s)))[:1500]
         for r in kept.itertuples()]
-    if write_sheet:
-        kept[["item", "head", "head_type", "relation", "tail", "tail_type", "provenance", "source_sentences"]].to_csv(
-            labels_dir / "triples_to_check.csv", index=False)
+    content = ["head", "head_type", "relation", "tail", "tail_type", "provenance"]
     path = labels_dir / "triple_labels.csv"
-    if not path.exists():
+    if not sync_sheet(kept[["item", *content, "source_sentences"]], labels_dir / "triples_to_check.csv", path, content):
         return None
     lab = pd.read_csv(path)
     return kept.drop(columns=["source_sentences"]).merge(lab, on="item")
@@ -374,7 +373,7 @@ def main() -> None:
     tables = graph_tables(kg)
     for name, tab in tables.items():
         tab.to_csv(out / f"graph_{name}.csv", index=False)
-    n_stmts = export_cypher(kg, chunks, ROOT / "data" / "neo4j" / "graph.cypher")
+    n_stmts = export_cypher(kg, chunks, (CACHE / "smoke" if args.quick else ROOT / "data" / "neo4j") / "graph.cypher")
     ret = evaluate_retrieval(R, questions, METHODS, GRAPH_DEFAULT, extracted, "default")
     ret.to_csv(out / "retrieval_per_question.csv", index=False)
     summ = pd.concat([summarize(ret, ["method", "hops"]), summarize(ret.assign(hops="all"), ["method", "hops"])])
@@ -420,14 +419,17 @@ def main() -> None:
     timer["answer_judge_wall_s"] = time.perf_counter() - t0
     ans.to_csv(out / "answers.csv", index=False)
     judge.to_csv(out / "judge_results.csv", index=False)
-    LABELS.mkdir(parents=True, exist_ok=True)
-    sheet = label_items(ans, qmap)
-    if not args.quick:
-        sheet.to_csv(LABELS / "answers_to_label.csv", index=False)
     ans = ans.merge(judge[["qid", "system", "verdict", "judge_correct", "judge_lenient"]], on=["qid", "system"])
+    # labels only score the items they were assigned to; a smoke run samples others, so it neither reads nor writes them
+    for name in ("judge_agreement.csv", "triple_spotcheck.csv"):
+        (out / name).unlink(missing_ok=True)
     ref_path = LABELS / "reference_labels.csv"
     ans["ref_correct"] = np.nan
-    if ref_path.exists() and not args.quick:
+    if args.quick:
+        log("  smoke test: reference labels not used")
+    elif not sync_sheet(label_items(ans, qmap), LABELS / "answers_to_label.csv", ref_path, ["qid", "answer"]):
+        log("  no reference labels for these answers; agreement not computed")
+    else:
         ref = pd.read_csv(ref_path)
         ans["item"] = [hashlib.sha1(f"{q}|{s}".encode()).hexdigest()[:8] for q, s in zip(ans.qid, ans.system)]
         lab = dict(zip(ref.item, ref.label))
@@ -448,8 +450,10 @@ def main() -> None:
     if ans.ref_correct.notna().all():
         by_ctx["ref_correct"] = ans.assign(r=ans.ref_correct.astype(float)).groupby("context_complete").r.mean()
     by_ctx.reset_index().to_csv(out / "answer_by_context.csv", index=False)
-    triple_check = triple_spotcheck(triples_df, {c.chunk_id: c for c in chunks}, LABELS, write_sheet=not args.quick)
-    if triple_check is not None:
+    triple_check = None if args.quick else triple_spotcheck(triples_df, by_id, LABELS)
+    if triple_check is None:
+        log("  no reference labels for these triples; spot-check not scored")
+    else:
         triple_check.to_csv(out / "triple_spotcheck.csv", index=False)
 
     n_cached, model_secs = llm.total_model_seconds()
